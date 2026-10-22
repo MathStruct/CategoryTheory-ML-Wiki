@@ -28,6 +28,7 @@ The [[Distribution Monad]] (finitely supported probability) and the non-empty [[
 - **[[Conditional Independence]]** (Definitions 12.12, 12.16), stated purely with string diagrams; the semigraphoid axioms become theorems.
 - **[[Almost-Sure Equality]]** (Definition 13.1): equality of kernels on the support of a state — the right notion of equality once inversions are involved.
 - **Sufficient statistics**, Fisher–Neyman factorisation, Basu's and Bahadur's theorems are proved synthetically (Fritz §14–16).
+- **Information measures**: with a divergence on each hom-set, entropy is the divergence of a morphism from determinism and mutual information its divergence from independence (Perrone); see [[Entropy in a Markov Category]].
 
 ## Markov categories are not enough for acausal models
 

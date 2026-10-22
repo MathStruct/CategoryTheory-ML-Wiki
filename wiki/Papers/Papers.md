@@ -34,6 +34,16 @@ One note per arXiv paper cited in this wiki: bibliographic data checked against 
 - [[The d-separation Criterion in Categorical Probability]] — Fritz & Klingler (2022), arXiv:2207.05740
 - [[Partial Markov Categories]] — Lavore et al. (2025), arXiv:2502.03477
 
+## Probabilistic programming and information geometry
+
+- [[Convenient Categories of Smooth Spaces]] — Baez & Hoffnung (2008), arXiv:0807.1704
+- [[New Insights and Perspectives on the Natural Gradient Method]] — Martens (2014), arXiv:1412.1193
+- [[A Convenient Category for Higher-Order Probability Theory]] — Heunen, Kammar, Staton & Yang (2017), arXiv:1701.02547
+- [[An Elementary Introduction to Information Geometry]] — Nielsen (2018), arXiv:1808.08271
+- [[Correctness of Automatic Differentiation via Diffeologies and Categorical Gluing]] — Huot, Staton & Vákár (2020), arXiv:2001.02209
+- [[ADEV - Sound Automatic Differentiation of Expected Values of Probabilistic Programs]] — Lew, Huot, Staton & Mansinghka (2022), arXiv:2212.06386
+- [[Compositional Information Geometry of Probabilistic Programs]] — Karwowski, Nielsen & Staton (2026), arXiv:2610.17886
+
 ## Bayesian lenses and statistical games
 
 - [[Bayesian Updates Compose Optically]] — Smithe (2020), arXiv:2006.01631

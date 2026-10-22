@@ -67,6 +67,7 @@ The research literature on categorical deep learning, categorical probability an
 3. *Categorical probability*: [[Copy-Discard Category]] → [[Markov Category]] → [[Giry Monad]] → [[Almost-Sure Equality]] → [[Conditionals and Disintegration]] → [[Bayesian Inversion]] → [[Conditional Independence]].
 4. *Compositional inference*: [[Open Model]] → [[Bayesian Lens]] → [[Variational Free Energy]] → [[Statistical Game]]; and games proper, [[Open Game]].
 5. *Acausal models and bookkeeping*: [[Hypergraph Category]] (factor graphs) → [[Partial Markov Category]] → [[Gaussian Relations]] → [[Rig]] (semirings in message passing) → [[Graded Monad]] → [[Double Category]].
+6. *Probabilistic programs and their geometry*: [[Entropy in a Markov Category]] → [[Quasi-Borel Space]] (higher-order probability) → [[Diffeological Space]] (higher-order smoothness, correctness of AD) → [[Fisher Information Metric]] → [[Natural Gradient]] → [[Automatic Differentiation of Expected Values]] → [[Information Geometry of Probabilistic Programs]]. The road from statistical games to the geometry their training needs (AutoBayes Definition 27).
 
 This track is the categorical background of [Lenticulum.jl](https://mathstruct.org/Lenticulum.jl/dev/vault/), whose theory vault links back to these notes.
 

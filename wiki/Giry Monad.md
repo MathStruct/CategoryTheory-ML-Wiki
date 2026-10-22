@@ -28,7 +28,7 @@ and the Kleisli composite of $f : X \to \mathcal G Y$ and $g : Y \to \mathcal G 
 | non-empty [[Power Set Monad|power set]] | $\mathbf{Set}$ | possibilistic kernels | yes (Fritz Ex. 2.6) |
 | probability monad of Gaussians | — | $\mathbf{Gauss}$ | yes; faithful into $\mathbf{Stoch}$ (Fritz Proposition 6.1) |
 
-Probabilistic programming languages denote programs as Kleisli morphisms of such monads; `sample`, `observe` and `return` are Kleisli composition, conditioning and $\eta$.
+Probabilistic programming languages denote programs as Kleisli morphisms of such monads; `sample`, `observe` and `return` are Kleisli composition, conditioning and $\eta$. A language that samples *functions* needs more: measurable spaces have no function spaces, and [[Quasi-Borel Space|quasi-Borel spaces]] supply them together with a probability monad that extends the Giry monad's Kleisli category.
 
 ````tabs
 tab: Julia
