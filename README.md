@@ -2,6 +2,8 @@
 
 An Obsidian vault (`wiki/`) built from *Seven Sketches in Compositionality*, *Category Theory for Scientists* ([arXiv:1302.6946](https://arxiv.org/abs/1302.6946), PDF in `Books/`), *The Dao of Functional Programming* and *Kittenlab.jl*: one note per concept, exercises with solutions, and Julia (Catlab), Lean (Mathlib) and Haskell code for each idea. Start with `wiki/Start Here.md`.
 
+`Planned.txt` lists concept notes that are planned but not written yet, with where the idea came from (not published).
+
 ## Running the code tabs
 
 - **Julia**: the snippets target Catlab **v0.16** (`] add Catlab@0.16`). Each Julia tab starts with a **Docs:** line linking the Catlab v0.16 / GATlab / ACSets documentation (or the Kittenlab lecture) for what it uses; a **Builds on:** line names notes whose Julia code must be run first (the Kittenlab-style mini-library of `Category`, `Preorder`, `VCategory`, …). Kittenlab itself: `] add https://github.com/AlgebraicJulia/Kittenlab.jl`. See `wiki/Catlab.md`.

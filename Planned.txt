@@ -1,0 +1,69 @@
+Planned articles for the CT-ML wiki
+===================================
+
+Concept notes not written yet, with where the idea came from. This file is not published
+(only wiki/ is). Add a line whenever something comes up while reading; move it out when the
+note exists. Sources must be checked against the paper (arXiv or Crossref) before a note cites
+them, as for every note in the wiki.
+
+Format: Title -- why it is wanted -- starting points (unchecked unless marked)
+
+
+Strand B: the categorical side of a statistical Prolog (proposed 2026-10-22)
+----------------------------------------------------------------------------
+Unification as a Coequalizer -- unification is a coequalizer in a category of substitutions
+    -- Rydeheard & Burstall, Computational Category Theory (1988); Goguen, What is
+    unification? (1989)
+Categorical Semantics of Logic Programs -- what a Prolog program denotes -- Asperti &
+    Martini (ICLP 1989); Kinoshita & Power, fibrational semantics (1996); Komendantskaya &
+    Power, coalgebraic logic programming; Bonchi & Zanasi, saturated semantics (2013)
+Graphical Conjunctive Queries (concept note; the paper note exists) -- queries as string
+    diagrams in cartesian bicategories, for Sophia's query algebra -- Bonchi, Seeber &
+    Sobocinski (CSL 2018)
+
+
+Geometry and topology of models (from Lenticulum LP-010, LP-012, 2026-10-22)
+---------------------------------------------------------------------------
+Cellular Sheaf -- a factor graph as a cellular sheaf: local state spaces on variables and
+    factors, agreement maps on edges; global sections = consistent assignments; the sheaf
+    Laplacian measures inconsistency -- Hansen & Ghrist, Toward a spectral theory of cellular
+    sheaves (2019); Robinson, Topological Signal Processing (2014)
+Singular Learning Theory -- where a model's variety is singular, the Fisher metric
+    degenerates and the parameter count is replaced by the real log canonical threshold --
+    Watanabe, Algebraic Geometry and Statistical Learning Theory (2009)
+Scheme -- what schemes add over varieties: non-reduced structure, tangent vectors as maps
+    from Spec R[e]/(e^2) (dual numbers, i.e. forward-mode AD), gluing by sheaves -- any
+    algebraic geometry text; link to Diffeological Space and Information Geometry of
+    Probabilistic Programs
+Algebraic Statistics -- graphical models as varieties, conditional independence as
+    determinantal constraints (Lenticulum has "Algebraic Statistics Bridge") -- Drton,
+    Sturmfels & Sullivant, Lectures on Algebraic Statistics (2009); Sullivant, Algebraic
+    Statistics (2018)
+Persistent Homology and Mapper -- TDA as exploration before structure learning -- Edelsbrunner
+    & Harer, Computational Topology; Singh, Memoli & Carlsson, Mapper (2007); Carlsson,
+    Topology and data (2009)
+Structure Learning -- PC, GES, NOTEARS, graphical lasso; Lenticulum's Bethe criterion as a
+    score -- Spirtes, Glymour & Scheines; Zheng et al., NOTEARS (2018); Friedman, Hastie &
+    Tibshirani, graphical lasso (2008)
+
+
+Tropical geometry (Daniel's reading, 2026-10-22)
+------------------------------------------------
+Tropical Semiring -- (R u {-inf}, max, +) as a rig (the wiki has Rig); log-sum-exp tends to
+    max as the temperature goes to 0 (Maslov dequantization), so sum-product message passing
+    becomes max-product (Viterbi, MAP) -- the Rig and Provenance Semiring notes; Lenticulum's
+    "Prolog and Logic Programming" §4 (semirings)
+Tropical Geometry of Statistical Models -- MAP inference and parametric inference as the
+    tropicalization of marginalisation -- Pachter & Sturmfels, PNAS 101 (2004)
+Tropical Geometry of ReLU Networks -- a ReLU network is a tropical rational function; its
+    decision boundary is a tropical hypersurface -- Zhang, Naitzat & Lim (ICML 2018)
+Tropical Lambda Calculus -- cited by Karwowski, Nielsen & Staton -- Barbarossa & Pistone,
+    Tropical Mathematics and the Lambda-Calculus II (2025)
+
+
+Hecke algebras (Daniel's reading, 2026-10-22)
+---------------------------------------------
+Hecke Algebra -- convolution algebra of functions on double cosets H\G/H; for G/H it is the
+    algebra of G-equivariant kernels; Iwahori-Hecke algebras give the Jones polynomial and
+    Kazhdan-Lusztig theory -- to check: whether equivariant CNNs on homogeneous spaces (Cohen,
+    Geiger & Weiler, NeurIPS 2019; kernels on double cosets) say "Hecke algebra" explicitly
