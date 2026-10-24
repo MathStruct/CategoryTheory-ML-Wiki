@@ -1,10 +1,10 @@
 #paper
 
-**New Insights and Perspectives on the Natural Gradient Method** — James Martens (2014). [arXiv:1412.1193](https://arxiv.org/abs/1412.1193) (v11, [PDF](https://arxiv.org/pdf/1412.1193v11)); Journal of Machine Learning Research 21 (2020) 1–76.
+**New Insights and Perspectives on the Natural Gradient Method** — James Martens (2014). [arXiv:1412.1193](https://arxiv.org/abs/1412.1193) (v11, [PDF](https://arxiv.org/pdf/1412.1193v11)); Journal of Machine Learning Research 21(146) (2020) 1–76.
 
 A critical analysis of natural gradient descent: it is a second-order method whose Fisher matrix coincides with the generalised Gauss–Newton matrix for exponential-family outputs, its parametrisation invariance holds only to first order, the empirical Fisher is a poor substitute, and its convergence and efficiency are analysed asymptotically.
 
-> Sources: the paper, arXiv:1412.1193v11, checked against the arXiv listing and the JMLR version. Index: [[Papers]].
+> Sources: the paper, arXiv:1412.1193v11, checked against the arXiv listing and the JMLR page (21(146):1–76). Index: [[Papers]].
 
 ## Key definitions and results
 
