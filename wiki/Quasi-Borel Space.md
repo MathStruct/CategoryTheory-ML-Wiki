@@ -12,7 +12,8 @@ A **morphism** $(X, M_X) \to (Y, M_Y)$ (Definition 11) is a function $f$ with $f
 
 ## Why not measurable spaces: no space of functions
 
-> **Proposition 6 (Aumann).** $\mathbf{Meas}$ is not cartesian closed: no $\sigma$-algebra on $\mathbf{Meas}(\mathbb R, \mathbb R)$ makes evaluation $\varepsilon(f, r) = f(r)$ measurable.
+> [!proposition] 6 (Aumann)
+> $\mathbf{Meas}$ is not cartesian closed: no $\sigma$-algebra on $\mathbf{Meas}(\mathbb R, \mathbb R)$ makes evaluation $\varepsilon(f, r) = f(r)$ measurable.
 
 So a measurable space of functions $\mathbb R \to \mathbb R$ does not exist, and a probabilistic program that samples a *function* (a prior over regression curves, a random neural network, a stochastic process passed as an argument) has no measure-theoretic type. $\mathbf{QBS}$ repairs this:
 
@@ -23,7 +24,11 @@ So a measurable space of functions $\mathbb R \to \mathbb R$ does not exist, and
 
 A **probability measure** on $(X, M_X)$ (Definition 10) is a pair $(\alpha, \mu)$ of a random element $\alpha \in M_X$ and a probability measure $\mu$ on $\mathbb R$: a law on the sample space, pushed forward along a random element. Pairs with the same pushforward are identified, giving $P(X)$.
 
-> **Theorem 21.** $(P, \eta, \gg\!=)$ is a strong monad on $\mathbf{QBS}$. **Proposition 22**: it is commutative, its functorial action is $[\alpha, \mu] \mapsto [f \circ \alpha, \mu]$, and the forgetful $L$ extends to a faithful functor from its [[Kleisli Category]] to that of the [[Giry Monad]].
+> [!theorem] 21
+> $(P, \eta, \gg\!=)$ is a strong monad on $\mathbf{QBS}$.
+
+> [!proposition] 22
+> This monad is commutative, its functorial action is $[\alpha, \mu] \mapsto [f \circ \alpha, \mu]$, and the forgetful $L$ extends to a faithful functor from its [[Kleisli Category]] to that of the [[Giry Monad]].
 
 Commutativity is what makes $\mathrm{Kl}(P)$ a [[Markov Category]]: independent samples can be reordered, as in the Giry monad. The new thing is that $X$ can now be a function space. §VI of the paper gives Bayesian linear regression: the prior is a probability measure on $\mathbb R^{\mathbb R}$, the random line $x \mapsto s x + b$ with $s, b \sim \mathcal N(0, 3^2)$, and the posterior is obtained by `observe` statements, all as morphisms of $\mathbf{QBS}$. De Finetti's theorem holds for quasi-Borel spaces in a weak form (Theorem 29).
 

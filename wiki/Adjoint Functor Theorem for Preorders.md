@@ -1,6 +1,9 @@
 #theorem #proof
 
-**Theorem 1.115.** Suppose $Q$ is a [[Preorder]] that has all [[Meet|meets]] and let $P$ be any preorder. A [[Monotone Map]] $g : Q \to P$ preserves meets if and only if it is a right adjoint (of a [[Galois Connection]]). Similarly, if $P$ has all [[Join|joins]] and $Q$ is any preorder, a monotone $f : P \to Q$ preserves joins iff it is a left adjoint.
+> [!theorem] 1.115
+> Suppose $Q$ is a [[Preorder]] that has all [[Meet|meets]] and let $P$ be any preorder. A [[Monotone Map]] $g : Q \to P$ preserves meets if and only if it is a right adjoint (of a [[Galois Connection]]). Similarly, if $P$ has all [[Join|joins]] and $Q$ is any preorder, a monotone $f : P \to Q$ preserves joins iff it is a left adjoint.
+
+^thm-1-115
 
 > Sources: 7 Sketches Theorem 1.115; DaoFP §10.8 ("Freyd's theorem in a preorder", "Solution set condition"); general version: [[Adjoint Functor Theorem]].
 

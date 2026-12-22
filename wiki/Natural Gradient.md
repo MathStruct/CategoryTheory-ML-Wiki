@@ -13,8 +13,9 @@ The ordinary gradient $\nabla_\theta \ell$ is a *covector*: it says how $\ell$ c
 ## Why: invariance under reparametrisation
 
 > **Property 5 (Nielsen).** The natural gradient is invariant under coordinate transformations.
->
-> **Theorem 1 (Martens §12).** If $\theta = \zeta(\gamma)$ and the curvature matrices satisfy $J_\zeta^\top B_\theta J_\zeta = B_\gamma$, then the update $d\theta = -\alpha B_\theta^{-1} \nabla h$ and the update $d\gamma = -\alpha B_\gamma^{-1} \nabla_\gamma h$ agree to first order: $\zeta(\gamma + d\gamma) \approx \theta + d\theta$, exactly when $\zeta$ is affine.
+
+> [!theorem] 1 (Martens §12)
+> If $\theta = \zeta(\gamma)$ and the curvature matrices satisfy $J_\zeta^\top B_\theta J_\zeta = B_\gamma$, then the update $d\theta = -\alpha B_\theta^{-1} \nabla h$ and the update $d\gamma = -\alpha B_\gamma^{-1} \nabla_\gamma h$ agree to first order: $\zeta(\gamma + d\gamma) \approx \theta + d\theta$, exactly when $\zeta$ is affine.
 
 The Fisher metric satisfies the condition of Theorem 1 because it is a metric tensor. So training a coin in log-odds or in probabilities, a Gaussian in $(\mu, \sigma)$ or in $(\mu, \log\sigma)$, gives the same trajectory to first order. Plain gradient descent does not have this property: its trajectory depends on the chosen coordinates (see the code below). Amari also showed that natural gradient with a $1/k$ step size is asymptotically **Fisher-efficient**, attaining the Cramér–Rao bound (Martens §14.1).
 

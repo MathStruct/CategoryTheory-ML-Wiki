@@ -33,7 +33,8 @@ For closed $\mathcal{V}$:
 
 **Self-enrichment** (Remark 2.89): $\mathcal{V}(v, w) := v \multimap w$ makes $\mathcal{V}$ a $\mathcal{V}$-[[Enriched Category|category]]: $I \leq (x \multimap x)$ since $I \otimes x \leq x$, and (e) is composition. "Before you can really enrich others, you should really enrich yourself." DaoFP §20.1: any monoidal closed *category* is self-enriched via internal homs $[a, b]$, with composition from the evaluation counit.
 
-**Proposition 2.98.** If $\mathcal{V}$ has all joins, then $\mathcal{V}$ is closed iff $\otimes$ distributes over joins (2.88); then $v \multimap w = \bigvee \{a \mid a \otimes v \leq w\}$ by the [[Adjoint Functor Theorem for Preorders]]. A closed preorder with all joins is a [[Quantale]].
+> [!proposition] 2.98
+> If $\mathcal{V}$ has all joins, then $\mathcal{V}$ is closed iff $\otimes$ distributes over joins (2.88); then $v \multimap w = \bigvee \{a \mid a \otimes v \leq w\}$ by the [[Adjoint Functor Theorem for Preorders]]. A closed preorder with all joins is a [[Quantale]].
 
 ````tabs
 tab: Julia

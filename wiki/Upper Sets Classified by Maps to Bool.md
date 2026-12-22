@@ -1,6 +1,9 @@
 #theorem #proof
 
-**Proposition 1.78.** Let $P$ be a [[Preorder]]. [[Monotone Map|Monotone maps]] $P \to \mathbb{B}$ are in one-to-one correspondence with [[Upper Set|upper sets]] of $P$.
+> [!proposition] 1.78
+> Let $P$ be a [[Preorder]]. [[Monotone Map|Monotone maps]] $P \to \mathbb{B}$ are in one-to-one correspondence with [[Upper Set|upper sets]] of $P$.
+
+^prop-1-78
 
 > Source: 7 Sketches Proposition 1.78, Exercise 1.79; Kittenlab Lecture 14 (subsets as characteristic functions).
 

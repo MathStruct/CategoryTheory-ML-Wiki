@@ -6,7 +6,7 @@ A **hypergraph category** is a [[Symmetric Monoidal Category]] $(\mathcal{C}, I,
 
 ## Examples
 
-- **$\mathbf{Cospan}_{\mathcal{C}}$** for any $\mathcal{C}$ with finite colimits (Example 6.61) — the prototype; $\mathbf{Cospan}_{\mathbf{FinSet}}$ is equivalent to the hypergraph prop presented by the Frobenius axioms (Theorem 6.58). Its wiring diagrams are [[Undirected Wiring Diagram|undirected wiring diagrams]].
+- **$\mathbf{Cospan}_{\mathcal{C}}$** for any $\mathcal{C}$ with finite colimits (Example 6.61) — the prototype; $\mathbf{Cospan}_{\mathbf{FinSet}}$ is equivalent to the hypergraph prop presented by the Frobenius axioms ([[Frobenius Monoid#^thm-6-58|Theorem 6.58]]). Its wiring diagrams are [[Undirected Wiring Diagram|undirected wiring diagrams]].
 - **[[Corelation|$\mathbf{Corel}$]]** (Example 6.64), **$\mathbf{LinRel}_R$** in two ways (Example 6.65), **[[Category of Relations|$\mathbf{Rel}$]]**.
 - **[[Decorated Cospan|Decorated cospans]] $\mathbf{Cospan}_F$** (Theorem 6.77) — e.g. open electric circuits, open [[Petri Net|Petri nets]], Markov processes; [[Structured Cospan|structured cospans]] and [[Open Graph|open graphs]].
 - Every hypergraph prop is a [[Operad Algebra|$\mathbf{Cospan}$-algebra]] and conversely (Proposition 6.101).

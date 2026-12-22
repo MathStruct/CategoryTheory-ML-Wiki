@@ -1,13 +1,14 @@
 #theorem #proof #example
 
-**Proposition (CTfS 2.7.3.1).** Writing $A + B$ for the [[Coproduct]] (disjoint union), $A \times B$ for the [[Product]], $B^A$ for the set of functions $A \to B$ ([[Exponential Object]]), and $0 = \varnothing$, $1 = \{\star\}$, there are isomorphisms, for all sets $A, B, C$:
-
-| addition | multiplication | exponentiation |
-|---|---|---|
-| $A + 0 \cong A$ | $A \times 0 \cong 0$, $A \times 1 \cong A$ | $A^0 \cong 1$, $A^1 \cong A$ |
-| $A + B \cong B + A$ | $A \times B \cong B \times A$ | $0^A \cong 0$ (for $A \neq 0$), $1^A \cong 1$ |
-| $(A + B) + C \cong A + (B + C)$ | $(A \times B) \times C \cong A \times (B \times C)$ | $A^{B + C} \cong A^B \times A^C$ |
-| | $A \times (B + C) \cong (A \times B) + (A \times C)$ | $(A^B)^C \cong A^{B \times C}$ |
+> [!proposition] CTfS 2.7.3.1
+> Writing $A + B$ for the [[Coproduct]] (disjoint union), $A \times B$ for the [[Product]], $B^A$ for the set of functions $A \to B$ ([[Exponential Object]]), and $0 = \varnothing$, $1 = \{\star\}$, there are isomorphisms, for all sets $A, B, C$:
+>
+> | addition | multiplication | exponentiation |
+> |---|---|---|
+> | $A + 0 \cong A$ | $A \times 0 \cong 0$, $A \times 1 \cong A$ | $A^0 \cong 1$, $A^1 \cong A$ |
+> | $A + B \cong B + A$ | $A \times B \cong B \times A$ | $0^A \cong 0$ (for $A \neq 0$), $1^A \cong 1$ |
+> | $(A + B) + C \cong A + (B + C)$ | $(A \times B) \times C \cong A \times (B \times C)$ | $A^{B + C} \cong A^B \times A^C$ |
+> | | $A \times (B + C) \cong (A \times B) + (A \times C)$ | $(A^B)^C \cong A^{B \times C}$ |
 
 "One can think of the natural numbers as literally being the isomorphism classes of finite sets — that's what they are used for in counting": to count cows in a field is to build a bijection between the herd and $\underline{n}$ ([[Cardinality]]). So the laws of arithmetic of $\mathbb N$ are shadows of isomorphisms of sets; that multiplication distributes over addition "is a fact about grids of dots".
 

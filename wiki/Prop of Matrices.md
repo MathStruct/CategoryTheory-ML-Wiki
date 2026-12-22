@@ -12,9 +12,32 @@ $$
 
 ## Results
 
-- **Theorem 5.53 ([[Functorial Semantics]]).** There is a prop functor $S : \mathbf{SFG}_R \to \mathbf{Mat}(R)$ sending each [[Signal Flow Graph|icon]] to its matrix; it exists by the universal property of [[Free Prop|free props]]. **Proposition 5.54**: $S(g)(i, j)$ is the total amplification from input $i$ to output $j$ — proved by induction over prop expressions: for $\alpha \mathbin{;} \beta$, every path from $i$ to $k$ passes through some middle port $j$ and distributivity gives $\sum_j \alpha(i,j) \ast \beta(j,k)$; for $\alpha + \beta$ no new paths appear, only reindexing.
-- **Proposition 5.56 (fullness).** Every matrix is $S(g)$ for some signal flow graph: for $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ use four layers — (i) copies (and discards), (ii) scalars $a, b, c, d$, (iii) swaps and identities rearranging wires, (iv) adds (and zeros) — so that there is exactly one path from input $i$ to output $j$ carrying exactly the scalar $M(i,j)$ (Eq. 5.57; general case [[7S Chapter 5 Exercises#Exercise 5.59|7S Exercise 5.59]]; examples [[7S Chapter 5 Exercises#Exercise 5.58|7S Exercise 5.58]]).
-- **Theorem 5.60 (presentation).** $\mathbf{Mat}(R)$ is isomorphic to the prop presented by the generators $G_R$ and the equations of [[Graphical Linear Algebra]]: copy is a cocommutative comonoid, add is a commutative monoid, they form a bialgebra, and scalars interact by $a \mathbin{;} b = ab$, copying/discarding scalars, $a + b$ via copy-then-add, and $0$ = discard-then-zero. Proof idea: the equations rewrite any expression to the four-layer normal form.
+> [!theorem] 5.53 ([[Functorial Semantics]])
+> There is a prop functor $S : \mathbf{SFG}_R \to \mathbf{Mat}(R)$ sending each [[Signal Flow Graph|icon]] to its matrix; it exists by the universal property of [[Free Prop|free props]].
+
+^thm-5-53
+
+> [!proposition] 5.54
+> $S(g)(i, j)$ is the total amplification from input $i$ to output $j$.
+
+^prop-5-54
+
+*Proof.* By induction over prop expressions: for $\alpha \mathbin{;} \beta$, every path from $i$ to $k$ passes through some middle port $j$ and distributivity gives $\sum_j \alpha(i,j) \ast \beta(j,k)$; for $\alpha + \beta$ no new paths appear, only reindexing.
+
+> [!proposition] 5.56 (fullness)
+> Every matrix is $S(g)$ for some signal flow graph.
+
+^prop-5-56
+
+For $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ use four layers — (i) copies (and discards), (ii) scalars $a, b, c, d$, (iii) swaps and identities rearranging wires, (iv) adds (and zeros) — so that there is exactly one path from input $i$ to output $j$ carrying exactly the scalar $M(i,j)$ (Eq. 5.57; general case [[7S Chapter 5 Exercises#Exercise 5.59|7S Exercise 5.59]]; examples [[7S Chapter 5 Exercises#Exercise 5.58|7S Exercise 5.58]]).
+
+> [!theorem] 5.60 (presentation)
+> $\mathbf{Mat}(R)$ is isomorphic to the prop presented by the generators $G_R$ and the equations of [[Graphical Linear Algebra]]: copy is a cocommutative comonoid, add is a commutative monoid, they form a bialgebra, and scalars interact by $a \mathbin{;} b = ab$, copying/discarding scalars, $a + b$ via copy-then-add, and $0$ = discard-then-zero.
+
+^thm-5-60
+
+Proof idea: the equations rewrite any expression to the four-layer normal form.
+
 - $(1, \text{add}, \text{zero})$ is a commutative [[Monoid Object]] in $\mathbf{Mat}(R)$ and $(1, \text{copy}, \text{discard})$ a cocommutative comonoid (Examples 5.68, 5.70); the functor $U : \mathbf{Mat}(R) \to \mathbf{Set}$, $n \mapsto R^n$, is a [[Monoidal Functor]] carrying it to the additive monoid $(R, +, 0)$ ([[7S Chapter 5 Exercises#Exercise 5.69|7S Exercise 5.69]]).
 - Kittenlab: the functor $\mathsf{Fin} \to \mathbf{Mat}$ sends a function to its 0/1 matrix; the [[Coequalizer]] of $M, 0 : n \rightrightarrows m$ is $m - \mathrm{rank}(M)$ with an orthonormal complement as coequalizing matrix.
 

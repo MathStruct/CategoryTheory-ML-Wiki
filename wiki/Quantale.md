@@ -18,11 +18,16 @@ In $\mathbf{Cost}$ every $A \subseteq [0, \infty]$ has a join, its infimum in th
 
 ## Theory
 
-**Proposition 2.96.** A [[Preorder]] has all joins iff it has all meets. *Proof.* By duality it suffices to show joins give meets. For $A \subseteq P$ let $M_A := \{p \mid p \leq a \text{ for all } a \in A\}$ and $m_A := \bigvee M_A$. Then $m_A \leq a$ for all $a \in A$ (each $p \in M_A$ is $\leq a$, so is their join), and any lower bound $m'$ of $A$ lies in $M_A$, hence $m' \leq m_A$. $\blacksquare$ So a quantale has all meets too.
+> [!proposition] 2.96
+> A [[Preorder]] has all joins iff it has all meets.
 
-**Proposition 2.98.** A symmetric monoidal preorder with all joins is closed (hence a quantale) iff $\otimes$ distributes over joins, $v \otimes \bigvee A \cong \bigvee_{a \in A} v \otimes a$; then $v \multimap w = \bigvee \{a \mid a \otimes v \leq w\}$ ([[Adjoint Functor Theorem for Preorders]]).
+*Proof.* By duality it suffices to show joins give meets. For $A \subseteq P$ let $M_A := \{p \mid p \leq a \text{ for all } a \in A\}$ and $m_A := \bigvee M_A$. Then $m_A \leq a$ for all $a \in A$ (each $p \in M_A$ is $\leq a$, so is their join), and any lower bound $m'$ of $A$ lies in $M_A$, hence $m' \leq m_A$. $\blacksquare$ So a quantale has all meets too.
 
-**Remark 2.95 (the navigator).** A quantale personifies a *navigator*: given routes $A \to B$ and $B \to C$ they compose a route $A \to C$ (the monoidal product), and they search over way-points (the join). This is exactly what [[Matrix Multiplication in a Quantale]] does: $(M \ast N)(x, z) = \bigvee_y M(x,y) \otimes N(y,z)$, which computes the $\mathcal{V}$-category presented by a [[Weighted Graph]]. Generalized [[Hausdorff Distance]] also needs a quantale.
+> [!proposition] 2.98
+> A symmetric monoidal preorder with all joins is closed (hence a quantale) iff $\otimes$ distributes over joins, $v \otimes \bigvee A \cong \bigvee_{a \in A} v \otimes a$; then $v \multimap w = \bigvee \{a \mid a \otimes v \leq w\}$ ([[Adjoint Functor Theorem for Preorders]]).
+
+> [!remark] 2.95 (the navigator)
+> A quantale personifies a *navigator*: given routes $A \to B$ and $B \to C$ they compose a route $A \to C$ (the monoidal product), and they search over way-points (the join). This is exactly what [[Matrix Multiplication in a Quantale]] does: $(M \ast N)(x, z) = \bigvee_y M(x,y) \otimes N(y,z)$, which computes the $\mathcal{V}$-category presented by a [[Weighted Graph]]. Generalized [[Hausdorff Distance]] also needs a quantale.
 
 Noncommutative quantales (relations under composition, power sets of monoids) have applications to concurrency, process semantics and automata [AV93].
 

@@ -26,7 +26,8 @@ The last row is the reason for the name: change actions generalise the derivativ
 
 The immediate-consequence step of the transitive-closure program, $T(P) = E \cup (P \bowtie E)$, has derivative $T'(P, \delta) = \delta \bowtie E$ for insertion-only changes, because joins distribute over unions. Iterating a monotone map from $\bot$ while feeding each round only the *change* produced by the last round computes the same [[Least Fixed Point]]:
 
-> **Theorem 39 (incremental computation of least fixed points).** For a complete, continuous change action and a continuous, differentiable $f$, the least fixed point of $f$ is the limit of the sequence obtained by iterating $(x, \delta) \mapsto (x \oplus \delta,\; f'(x, \delta))$ from $(\bot, \bot)$.
+> [!theorem] 39 (incremental computation of least fixed points)
+> For a complete, continuous change action and a continuous, differentiable $f$, the least fixed point of $f$ is the limit of the sequence obtained by iterating $(x, \delta) \mapsto (x \oplus \delta,\; f'(x, \delta))$ from $(\bot, \bot)$.
 
 That is semi-naïve evaluation, proved once for every differentiable program rather than once per language feature. Theorem 43 goes further and differentiates the fixed-point operator *itself*, so that when the base facts change one can update an already computed fixed point instead of recomputing it — incremental view maintenance for recursive queries.
 

@@ -1,6 +1,7 @@
 #theorem #proof
 
-**Proposition 7.3 (pasting lemma).** In the commutative diagram below suppose the right square $(B, C, B', C')$ is a [[Pullback]]. Then the left square $(A, B, A', B')$ is a pullback if and only if the outer rectangle $(A, C, A', C')$ is a pullback.
+> [!proposition] 7.3 (pasting lemma)
+> In the commutative diagram below suppose the right square $(B, C, B', C')$ is a [[Pullback]]. Then the left square $(A, B, A', B')$ is a pullback if and only if the outer rectangle $(A, C, A', C')$ is a pullback.
 
 ```tikz
 \usepackage{tikz-cd}

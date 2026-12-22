@@ -28,8 +28,10 @@ $$
 
 Energies are pointwise, so they simply add; entropies are functionals of distributions, so the upstream one is averaged under the downstream inversion and the downstream one is evaluated at the pushed-forward prior.
 
-> **Theorem 23 (chain rule for free energy).**
+> [!theorem] 23 (chain rule for free energy)
 > $$F^{dc}(\pi, z) \;=\; \mathop{\mathbb E}_{(y,b) \sim d'_{c_*\pi}(z)}\bigl[F^c(\pi, y)\bigr] \;+\; F^d(c_*\pi, z).$$
+
+^thm-23
 
 The additive energy and the chained entropy conspire to give one clean recursion for the total loss: **losses can be composed mechanically and locally, like gradients in differentiable programming**, instead of deriving an ELBO for every model by hand. Parallel composition adds both halves (Definition 25); its laxness, for Shannon entropies, is measured by the **mutual information** between the branches (Remark 26).
 

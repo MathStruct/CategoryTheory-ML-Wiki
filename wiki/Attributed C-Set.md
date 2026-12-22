@@ -13,7 +13,8 @@ So the combinatorial part is free to map, glue and quotient as in any C-set, whi
 
 Fixing attribute values looks like an extra condition, but it is a familiar construction in disguise:
 
-> **Theorem 2.** For a schema $S$ and typing $K$, the category $\mathbf{Acset}^S_K$ is isomorphic to a [[Slice Category]] $\mathbf{Set}^{\mathcal C}/D$ for a C-set $D$ built from $K$ by a [[Kan Extension]].
+> [!theorem] 2
+> For a schema $S$ and typing $K$, the category $\mathbf{Acset}^S_K$ is isomorphic to a [[Slice Category]] $\mathbf{Set}^{\mathcal C}/D$ for a C-set $D$ built from $K$ by a [[Kan Extension]].
 
 Everything known about C-sets transfers. Limits and colimits are computed pointwise (Proposition 1) and lift through the slice (Propositions 3, 5); acsets have all finite limits (Corollary 6) and the colimits that respect attributes. Hence Catlab's generic `limit`, `colimit`, `homomorphism`, [[Data Migration Functor|data migration]] and [[Double-Pushout Rewriting|DPO rewriting]] work for every schema without schema-specific code — the point of the paper's title.
 

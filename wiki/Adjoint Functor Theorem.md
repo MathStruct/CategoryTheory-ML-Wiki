@@ -1,6 +1,7 @@
 #theorem #proof #annotation
 
-**Freyd's adjoint functor theorem.** Let $L : \mathcal{D} \to \mathcal{C}$ be a [[Functor]] from a (small-)cocomplete, locally small category that preserves [[Colimit|colimits]]. If for every $c \in \mathcal{C}$ there is a **solution set** — a set-indexed family $(d_i, f_i : Ld_i \to c)_{i \in I}$ such that every $f : Ld \to c$ factors as $f = f_i \circ Lh$ for some $i$ and $h : d \to d_i$ (a weakly terminal *set* in the [[Comma Category]] $L \downarrow c$) — then $L$ has a right adjoint. Dually, a limit-preserving functor from a complete category with solution sets has a left adjoint.
+> [!theorem] Freyd's adjoint functor theorem
+> Let $L : \mathcal{D} \to \mathcal{C}$ be a [[Functor]] from a (small-)cocomplete, locally small category that preserves [[Colimit|colimits]]. If for every $c \in \mathcal{C}$ there is a **solution set** — a set-indexed family $(d_i, f_i : Ld_i \to c)_{i \in I}$ such that every $f : Ld \to c$ factors as $f = f_i \circ Lh$ for some $i$ and $h : d \to d_i$ (a weakly terminal *set* in the [[Comma Category]] $L \downarrow c$) — then $L$ has a right adjoint. Dually, a limit-preserving functor from a complete category with solution sets has a left adjoint.
 
 > Sources: DaoFP §10.8 ("Freyd's adjoint functor theorem", "Freyd's theorem in a preorder", "Solution set condition", "Defunctionalization"), §9.5 ("The existence of the terminal object"); preorder case: 7 Sketches Theorem 1.115 ([[Adjoint Functor Theorem for Preorders]]).
 

@@ -19,11 +19,15 @@ A **monotone map** between [[Preorder|preorders]] $(A, \leq_A)$ and $(B, \leq_B)
 
 ## Monotone maps are functors (Kittenlab Lecture 5)
 
-**Proposition.** A [[Functor]] between preorders $X$ and $Y$ viewed as categories is exactly a function $F : X \to Y$ with $x \leq x'$ implying $F(x) \leq F(x')$.
+> [!proposition]
+> A [[Functor]] between preorders $X$ and $Y$ viewed as categories is exactly a function $F : X \to Y$ with $x \leq x'$ implying $F(x) \leq F(x')$.
 
 *Proof.* A morphism $x \to y$ must be sent to a morphism $F(x) \to F(y)$, and since there is at most one morphism between any two objects, $F$ automatically preserves composites and identities. $\blacksquare$
 
-**Proposition 1.70.** The [[Identity Function]] is monotone, and the composite $f \mathbin{;} g$ of monotone maps is monotone ([[7S Chapter 1 Exercises#Exercise 1.71|7S Exercise 1.71]]). Hence preorders and monotone maps form a category $\mathbf{Preord}$ (Kittenlab: $\mathsf{Preorder}$), a full [[Subcategory]] of $\mathbf{Cat}$; see [[Category of Preorders]].
+> [!proposition] 1.70
+> The [[Identity Function]] is monotone, and the composite $f \mathbin{;} g$ of monotone maps is monotone ([[7S Chapter 1 Exercises#Exercise 1.71|7S Exercise 1.71]]). Hence preorders and monotone maps form a category $\mathbf{Preord}$ (Kittenlab: $\mathsf{Preorder}$), a full [[Subcategory]] of $\mathbf{Cat}$; see [[Category of Preorders]].
+
+^prop-1-70
 
 Some functors involving $\mathbf{Preord}$ (Kittenlab):
 1. $\mathbf{Preord} \to \mathbf{Cat}$, view a preorder as a category;

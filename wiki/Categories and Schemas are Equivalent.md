@@ -6,7 +6,8 @@ A [[Database Schema|schema]] is a [[Graph]] together with a congruence of path e
 
 Schemas and schema morphisms form a category $\mathbf{Sch}$ (composition is the composition in the [[Kleisli Category]] of the $\mathrm{Paths}$ [[Monad]] on $\mathbf{Grph}$, CTfS Remark 5.3.2.7), and
 
-> **Theorem (CTfS 4.4.2.3).** The functors $L : \mathbf{Sch} \to \mathbf{Cat}$ and $R : \mathbf{Cat} \to \mathbf{Sch}$ form an [[Equivalence of Categories]] $\mathbf{Sch} \simeq \mathbf{Cat}$.
+> [!theorem] CTfS 4.4.2.3
+> The functors $L : \mathbf{Sch} \to \mathbf{Cat}$ and $R : \mathbf{Cat} \to \mathbf{Sch}$ form an [[Equivalence of Categories]] $\mathbf{Sch} \simeq \mathbf{Cat}$.
 
 > Sources: CTfS §4.4 (Exercise 4.4.1.1, Definition 4.4.1.2, Slogan 4.4.1.3, Examples 4.4.1.4, Exercises 4.4.1.5–4.4.1.7, Constructions 4.4.2.1–4.4.2.2, Theorem 4.4.2.3), Slogan 4.2.2.1, Remark 5.3.2.7; 7 Sketches §3.2.2 (presenting categories via graphs and equations).
 

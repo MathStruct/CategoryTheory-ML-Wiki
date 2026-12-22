@@ -4,7 +4,8 @@ If $G$ is a [[Graph]], a **path** in $G$ is a list $e_1, \dots, e_n$ of arrows s
 
 > Sources: 7 Sketches Definition 1.36, Example 1.37, §3.2.1; Kittenlab Lecture 6, 8, 10; CTfS Definition 3.3.2.1, Example 3.3.2.2, Exercises 3.3.2.3–3.3.2.4, 3.3.3.5
 
-**Proposition (Kittenlab).** A path $e_1,\dots,e_n$ from $a$ to $b$ and a path $e'_1,\dots,e'_m$ from $b$ to $c$ concatenate to a path $e_1,\dots,e_n,e'_1,\dots,e'_m$ from $a$ to $c$. Hence there is a category $\mathrm{Path}(G)$ — the [[Free Category]] on $G$ — with objects the vertices, morphisms the paths, composition concatenation, and identities the empty paths.
+> [!proposition] Kittenlab
+> A path $e_1,\dots,e_n$ from $a$ to $b$ and a path $e'_1,\dots,e'_m$ from $b$ to $c$ concatenate to a path $e_1,\dots,e_n,e'_1,\dots,e'_m$ from $a$ to $c$. Hence there is a category $\mathrm{Path}(G)$ — the [[Free Category]] on $G$ — with objects the vertices, morphisms the paths, composition concatenation, and identities the empty paths.
 
 **Example (Kittenlab).** In the Romania road map, `Arad -> Sibiu -> Fagaras -> Bucharest` is a path.
 

@@ -1,12 +1,13 @@
 #theorem #proof #program
 
-**Yoneda lemma.** Let $\mathcal{C}$ be a (locally small) [[Category]], $F : \mathcal{C} \to \mathbf{Set}$ a [[Functor]], and $X$ an object. Then there is a bijection
-
-$$
-[\mathcal{C}, \mathbf{Set}]\big(\mathrm{Hom}(X, -),\, F\big) \;\cong\; F(X),
-$$
-
-natural in both $X$ and $F$. Dually (contravariant Yoneda), $[\mathcal{C}^{\mathrm{op}}, \mathbf{Set}](\mathrm{Hom}(-, X), F) \cong F(X)$ for a [[Presheaf]] $F$.
+> [!lemma] Yoneda
+> Let $\mathcal{C}$ be a (locally small) [[Category]], $F : \mathcal{C} \to \mathbf{Set}$ a [[Functor]], and $X$ an object. Then there is a bijection
+>
+> $$
+> [\mathcal{C}, \mathbf{Set}]\big(\mathrm{Hom}(X, -),\, F\big) \;\cong\; F(X),
+> $$
+>
+> natural in both $X$ and $F$. Dually (contravariant Yoneda), $[\mathcal{C}^{\mathrm{op}}, \mathbf{Set}](\mathrm{Hom}(-, X), F) \cong F(X)$ for a [[Presheaf]] $F$.
 
 > Sources: Kittenlab Lecture 12 ("That's Yoneda, Babe"); DaoFP §3.3 ("Reasoning with Arrows"), §9.6 ("The Yoneda Lemma", "Yoneda lemma in programming", "The contravariant Yoneda lemma"), §9.10, §17.6 ("Ninja Yoneda"), §20.4 (enriched); 7 Sketches Exercise 1.66 ([[Yoneda Lemma for Preorders]]), Remark 1.82; DaoFP Preface: "the fundamental theorem of category theory"; CTfS §5.2.1.6 (Lemma 5.2.1.7: "each row in table $c$ induces its SIRS throughout the database")
 

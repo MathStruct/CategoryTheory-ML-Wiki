@@ -10,7 +10,8 @@ sending $x$ to the [[Presheaf]] of "the totality of views of $x$ from all possib
 
 > Sources: DaoFP §9.7 ("Yoneda Embedding"), §9.8, §9.10; Kittenlab Lecture 12; 7 Sketches Exercise 1.66 ($\uparrow : P^{\mathrm{op}} \to \mathcal{U}(P)$).
 
-**Theorem.** $\mathcal{Y}$ is **fully faithful**: injective on objects, injective on arrows (faithful), and surjective on hom-sets (full) — an *embedding* of $\mathcal{C}$ into its presheaf category, though not surjective on objects.
+> [!theorem]
+> $\mathcal{Y}$ is **fully faithful**: injective on objects, injective on arrows (faithful), and surjective on hom-sets (full) — an *embedding* of $\mathcal{C}$ into its presheaf category, though not surjective on objects.
 
 *Proof.* Substitute $F = \mathcal{C}(-, y)$ in the [[Yoneda Lemma]]: $[\mathcal{C}^{\mathrm{op}}, \mathbf{Set}](\mathcal{C}(-, x), \mathcal{C}(-, y)) \cong \mathcal{C}(x, y)$, naturally in $x, y$. The map sends $f$ to post-composition $(f \circ -)$ (`toNatural f = (f .)`) and its inverse applies a natural transformation to the identity (`fromNatural alpha = alpha id`). Post-composition preserves identities and composition, $((f \circ g) \circ -) = (f \circ -) \circ (g \circ -)$, hence also isomorphisms: $x \cong y$ iff $\mathcal{C}(-, x) \cong \mathcal{C}(-, y)$. $\blacksquare$
 

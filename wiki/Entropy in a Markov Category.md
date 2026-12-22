@@ -35,11 +35,14 @@ By Theorem 2.7 this is equivalent to marginalising not increasing divergence, jo
 
 ## What comes out on $\mathbf{Stoch}$
 
-> **Theorem 4.6.** For a probability measure $p$ on a standard Borel space, $\mathrm{copy} \circ p \ll p \otimes p$ iff $p$ is discrete.
->
-> **Corollary 4.7.** $H_{KL}(p) = -\sum_x p(x) \ln p(x)$ if $p$ is discrete, and $H_{KL}(p) = \infty$ otherwise.
->
-> **Theorem 4.10.** With the total variation divergence, $H_T(p) = 1 - (p \otimes p)(\Delta)$: the probability that two independent draws differ.
+> [!theorem] 4.6
+> For a probability measure $p$ on a standard Borel space, $\mathrm{copy} \circ p \ll p \otimes p$ iff $p$ is discrete.
+
+> [!corollary] 4.7
+> $H_{KL}(p) = -\sum_x p(x) \ln p(x)$ if $p$ is discrete, and $H_{KL}(p) = \infty$ otherwise.
+
+> [!theorem] 4.10
+> With the total variation divergence, $H_T(p) = 1 - (p \otimes p)(\Delta)$: the probability that two independent draws differ.
 
 So the categorical KL entropy of a Gaussian is **infinite**, not the differential entropy $\tfrac12 \log\det(2\pi e \Sigma)$. Copying a continuous variable produces a measure on the diagonal, which is singular with respect to $p \otimes p$. Differential entropy is a relative quantity: it depends on the reference measure (Lebesgue) and changes under reparametrisation. It is not intrinsic to the morphism, and Perrone's construction only sees intrinsic quantities.
 

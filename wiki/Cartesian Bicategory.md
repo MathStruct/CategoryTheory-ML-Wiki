@@ -24,7 +24,8 @@ So in any cartesian bicategory one defines a **map** to be a left adjoint, and m
 
 Fong and Spivak make the correspondence with logic precise. A **regular category** (Definition 3.3) has finite limits and pullback-stable image factorisations; its internal logic is **regular logic** — $=, \top, \wedge, \exists$ — exactly the logic of [[Conjunctive Query|conjunctive queries]]. Every regular category $\mathcal R$ has a bicategory of relations, built from jointly monic spans, and conversely a **relational po-category** (Definition 4.15: one in which every morphism has a *tabulation*, Definition 4.14) has a regular category of left adjoints:
 
-> **Theorem 7.3.** The 2-functors $\mathrm{Rel} : \mathbf{RgCat} \rightleftarrows \mathbf{RlPoCat} : \mathrm{LAdj}$ form an equivalence of 2-categories.
+> [!theorem] 7.3
+> The 2-functors $\mathrm{Rel} : \mathbf{RgCat} \rightleftarrows \mathbf{RlPoCat} : \mathrm{LAdj}$ form an equivalence of 2-categories.
 
 So "a regular category" and "a cartesian bicategory with tabulations" are two presentations of the same thing — one in terms of functions with images, one in terms of relations with an order. Carboni–Walters' functionally complete bicategories of relations (Definition 8.4) and Freyd–Scedrov's unital tabular allegories (Definitions 8.6–8.7) are the same notion again.
 

@@ -29,7 +29,8 @@ for all $m, n, p \in M$. It is **commutative** if also $m \ast n = n \ast m$.
 
 ## Monoids are one-object categories (Kittenlab Lecture 5)
 
-**Proposition.** A monoid is precisely the same thing as a [[Category]] with a single object.
+> [!proposition]
+> A monoid is precisely the same thing as a [[Category]] with a single object.
 
 *Proof.* If $\mathcal{C}$ has one object $x$ then $\mathrm{Hom}(x,x)$ is a monoid with $\ast = \circ$ and $e = 1_x$. Conversely a monoid $M$ gives a category with one object $x$, $\mathrm{Hom}(x,x) = M$, $\circ = \ast$, $1_x = e$. $\blacksquare$
 

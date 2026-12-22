@@ -8,7 +8,7 @@ Given a [[Preorder]] $(P, \leq)$, an **upper set** in $P$ is a [[Subset]] $U \su
 
 - On a [[Discrete Preorder]] every subset is an upper set, so $\mathcal{U}(X) = \mathcal{P}(X)$ ([[7S Chapter 1 Exercises#Exercise 1.55|7S Exercise 1.55]]).
 - The inclusion $\mathcal{U}(P) \to \mathcal{P}(P)$ is a [[Monotone Map]] (Example 1.64).
-- **[[Upper Sets Classified by Maps to Bool]]** (Proposition 1.78): upper sets of $P$ correspond to monotone maps $P \to \mathbb{B}$ via $U = f^{-1}(\mathsf{true})$.
+- **[[Upper Sets Classified by Maps to Bool]]** ([[Upper Sets Classified by Maps to Bool#^prop-1-78|Proposition 1.78]]): upper sets of $P$ correspond to monotone maps $P \to \mathbb{B}$ via $U = f^{-1}(\mathsf{true})$.
 - **Pullback**: a monotone $f : P \to Q$ induces $f^* : \mathcal{U}(Q) \to \mathcal{U}(P)$, $U \mapsto f^{-1}(U)$, which in terms of classifying maps is precomposition $u \mapsto f \mathbin{;} u$ ([[7S Chapter 1 Exercises#Exercise 1.79|7S Exercise 1.79]]).
 - **Principal upper sets and Yoneda**: $\uparrow p := \{p' \mid p \leq p'\}$ is an upper set, $\uparrow : P^{\mathrm{op}} \to \mathcal{U}(P)$ is monotone, and $p \leq p'$ iff $\uparrow p' \subseteq \uparrow p$ — the [[Yoneda Lemma for Preorders]] ([[7S Chapter 1 Exercises#Exercise 1.66|7S Exercise 1.66]]): to know an element is to know its web of relationships.
 

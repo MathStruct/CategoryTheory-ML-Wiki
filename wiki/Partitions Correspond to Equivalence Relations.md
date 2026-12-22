@@ -1,6 +1,9 @@
 #theorem #proof
 
-**Proposition 1.19.** Let $A$ be a [[Set]]. There is a one-to-one correspondence between the ways to [[Partition|partition]] $A$ and the [[Equivalence Relation|equivalence relations]] on $A$.
+> [!proposition] 1.19
+> Let $A$ be a [[Set]]. There is a one-to-one correspondence between the ways to [[Partition|partition]] $A$ and the [[Equivalence Relation|equivalence relations]] on $A$.
+
+^prop-1-19
 
 > Source: 7 Sketches Proposition 1.19, Exercise 1.20.
 

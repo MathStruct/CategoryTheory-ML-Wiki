@@ -4,7 +4,7 @@ A **bialgebra** in a [[Symmetric Monoidal Category]] is an object carrying both 
 
 > Sources: 7 Sketches §5.3.3 (Theorem 5.60: the equations of [[Graphical Linear Algebra]] include the bialgebra laws for the black/white pairs; the antipode is the scalar $-1$), §5.4.2, §6.3.1 (contrast: [[Frobenius Monoid|Frobenius]] laws); DaoFP §5.3, §16.2 (comonoids).
 
-- Contrast with a [[Frobenius Monoid]]: in a Frobenius structure the monoid and comonoid satisfy $\delta \circ \mu = (\mu \otimes \mathrm{id}) \circ (\mathrm{id} \otimes \delta)$ (they "commute past each other"), whereas in a bialgebra they *distribute*. In the [[Prop of Matrices|prop $\mathbf{Mat}(R)$]], each colour of copy/add nodes is Frobenius on its own, and the two colours together form a bialgebra (7 Sketches Theorem 5.60); with the $-1$ scalar as antipode, $\mathrm{Mat}(\mathbb{Z})$ is a Hopf algebra — "graphical linear algebra".
+- Contrast with a [[Frobenius Monoid]]: in a Frobenius structure the monoid and comonoid satisfy $\delta \circ \mu = (\mu \otimes \mathrm{id}) \circ (\mathrm{id} \otimes \delta)$ (they "commute past each other"), whereas in a bialgebra they *distribute*. In the [[Prop of Matrices|prop $\mathbf{Mat}(R)$]], each colour of copy/add nodes is Frobenius on its own, and the two colours together form a bialgebra (7 Sketches [[Prop of Matrices#^thm-5-60|Theorem 5.60]]); with the $-1$ scalar as antipode, $\mathrm{Mat}(\mathbb{Z})$ is a Hopf algebra — "graphical linear algebra".
 - Classical examples: the group algebra $k[G]$ with $\delta(g) = g \otimes g$, $s(g) = g^{-1}$; the universal enveloping algebra of a Lie algebra; the algebra of functions on a finite group.
 
 ````tabs

@@ -7,8 +7,8 @@ A **presentation** $(G, s, t, E)$ for a [[Prop]] consists of a signature $(G, s,
 **Universal property** (Remark 5.34): prop functors $\mathcal{G} \to \mathcal{C}$ correspond to functions $f : G \to \mathrm{Mor}(\mathcal{C})$ respecting arities such that $f(e_1) = f(e_2)$ in $\mathcal{C}$ for every $(e_1, e_2) \in E$, where $f(e)$ applies $f$ to each generator and composes in $\mathcal{C}$.
 
 **Examples.**
-- [[Prop of Matrices|$\mathbf{Mat}(R)$]] is presented by the signal-flow generators $G_R$ and the equations of Theorem 5.60 ([[Graphical Linear Algebra]]) — a *sound and complete* graphical calculus for matrices.
-- "The theory of monoids": generators $\mu : 2 \to 1$, $\eta : 0 \to 1$ with associativity and unit equations; its models in $\mathcal{C}$ are [[Monoid Object|monoid objects]] (Remark 5.74). Adding $\sigma \mathbin{;} \mu = \mu$ gives commutative monoids; the mirror images give comonoids; both with the Frobenius law give the theory of [[Frobenius Monoid|special commutative Frobenius monoids]], presenting $\mathbf{Cospan}_{\mathbf{FinSet}}$ (7 Sketches Theorem 6.58); further equations give bialgebras and [[Hopf Algebra|Hopf algebras]].
+- [[Prop of Matrices|$\mathbf{Mat}(R)$]] is presented by the signal-flow generators $G_R$ and the equations of [[Prop of Matrices#^thm-5-60|Theorem 5.60]] ([[Graphical Linear Algebra]]) — a *sound and complete* graphical calculus for matrices.
+- "The theory of monoids": generators $\mu : 2 \to 1$, $\eta : 0 \to 1$ with associativity and unit equations; its models in $\mathcal{C}$ are [[Monoid Object|monoid objects]] (Remark 5.74). Adding $\sigma \mathbin{;} \mu = \mu$ gives commutative monoids; the mirror images give comonoids; both with the Frobenius law give the theory of [[Frobenius Monoid|special commutative Frobenius monoids]], presenting $\mathbf{Cospan}_{\mathbf{FinSet}}$ (7 Sketches [[Frobenius Monoid#^thm-6-58|Theorem 6.58]]); further equations give bialgebras and [[Hopf Algebra|Hopf algebras]].
 - Lawvere's **algebraic theories** and Catlab's generalized algebraic theories (`@theory`) generalize this "syntax + equations, semantics = functors" pattern ([[Functorial Semantics]]).
 
 ````tabs

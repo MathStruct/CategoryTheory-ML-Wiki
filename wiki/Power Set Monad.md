@@ -16,7 +16,8 @@ For $X = \{a, b\}$ (CTfS Example 5.3.2.3): $\eta$ is $a \mapsto \{a\}$, $b \maps
 
 ## Kleisli arrows are relations
 
-**Theorem** ([[CTfS Chapter 5 Exercises#Exercise 5.3.3.5|CTfS Exercise 5.3.3.5]]). $\mathrm{Kl}(\mathcal P) \cong \mathbf{Rel}$, the [[Category of Relations]].
+> [!theorem] [[CTfS Chapter 5 Exercises#Exercise 5.3.3.5|CTfS Exercise 5.3.3.5]]
+> $\mathrm{Kl}(\mathcal P) \cong \mathbf{Rel}$, the [[Category of Relations]].
 
 *Proof.* A function $f : A \to \mathcal P(B)$ is the same as the relation $R_f = \{(a, b) \mid b \in f(a)\} \subseteq A \times B$, and conversely. Kleisli composition is $(g \circ_{\mathcal P} f)(a) = \mu(\mathcal P g (f a)) = \bigcup_{b \in f(a)} g(b)$, i.e. $c$ is reachable from $a$ iff there is a $b$ with $a R_f b$ and $b R_g c$ — relational composition. The Kleisli identity $\eta$ is the diagonal relation. $\blacksquare$
 

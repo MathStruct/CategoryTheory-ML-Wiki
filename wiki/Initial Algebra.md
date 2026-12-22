@@ -2,7 +2,8 @@
 
 The **initial algebra** of an [[Endofunctor]] $F$ is the [[Initial Object]] $(i, \iota)$ of the category of [[Algebra of an Endofunctor|$F$-algebras]]: for every algebra $(a, \alpha)$ there is a unique algebra morphism $f : i \to a$, the **catamorphism** ("banana brackets" $(\!|\alpha|\!)$, `cata alg`). Its carrier is the *least fixed point* $\mu F$.
 
-**Lambek's lemma.** The structure map $\iota : F i \to i$ is an [[Isomorphism]]; hence $F i \cong i$ — $i$ is a *fixed point* of $F$.
+> [!lemma] Lambek
+> The structure map $\iota : F i \to i$ is an [[Isomorphism]]; hence $F i \cong i$ — $i$ is a *fixed point* of $F$.
 
 *Proof.* $(F i, F \iota)$ is an algebra, so initiality gives $h : i \to F i$ with $h \circ \iota = F \iota \circ F h$. Then $\iota \circ h$ is an algebra morphism $(i, \iota) \to (i, \iota)$ (paste the square for $h$ with the trivially commuting square for $\iota$), and so is $\mathrm{id}_i$; by uniqueness $\iota \circ h = \mathrm{id}_i$. Then $h \circ \iota = F \iota \circ F h = F(\iota \circ h) = F(\mathrm{id}) = \mathrm{id}_{F i}$. $\blacksquare$
 

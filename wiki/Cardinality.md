@@ -6,7 +6,8 @@ A set $A$ has **cardinality** $n \in \mathbb{N}$, written $|A| = n$, if there is
 
 **Counting is building an isomorphism.** To count the cows in a field one points at a cow and says "1", at another and says "2", and so on: this builds a bijection between the herd and $\underline{n}$. So the natural numbers *are* the isomorphism classes of finite sets, and arithmetic mirrors set operations: $|A \sqcup B| = |A| + |B|$, $|A \times B| = |A| \cdot |B|$, $|B^A| = |B|^{|A|}$ — including $0^0 = 1$, since there is exactly one function $\varnothing \to \varnothing$ ([[Arithmetic of Sets]], [[CTfS Chapter 2 Exercises#Exercise 2.7.3.2|CTfS Exercise 2.7.3.2]]). E.g. $|\mathbf{Set}(\underline 5, \underline 2)| = 32$, $|\mathbf{Set}(\underline 2, \underline 5)| = 25$, and an $n$-element set has $n!$ automorphisms ([[CTfS Chapter 2 Exercises#Exercise 2.1.2.10|CTfS Exercise 2.1.2.10]]).
 
-**Theorem.** If two finite sets have the same cardinality, then they are [[Isomorphism|isomorphic]].
+> [!theorem]
+> If two finite sets have the same cardinality, then they are [[Isomorphism|isomorphic]].
 
 *Proof (induction on cardinality).* If $A$ and $B$ both have $0$ elements they are the same set and the identity is an isomorphism. Suppose all sets of cardinality $n$ are isomorphic and let $A = \{a\} \cup A'$, $B = \{b\} \cup B'$ have cardinality $n+1$. By hypothesis there is an isomorphism $f' : A' \to B'$; define $f(a) = b$ and $f(x) = f'(x)$ for $x \in A'$. This is surjective (hits $b$ and, by hypothesis, everything in $B'$) and injective (distinct elements of $A'$ go to distinct elements; $f(a) = b \notin B'$). By [[Bijection|the theorem on bijections]] $f$ is an isomorphism. $\blacksquare$
 

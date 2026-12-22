@@ -1,6 +1,7 @@
 #theorem #proof
 
-**Theorem 2.49.** There is a one-to-one correspondence between [[Preorder|preorders]] and [[Bool (Monoidal Preorder)|$\mathbf{Bool}$]]-[[Enriched Category|categories]].
+> [!theorem] 2.49
+> There is a one-to-one correspondence between [[Preorder|preorders]] and [[Bool (Monoidal Preorder)|$\mathbf{Bool}$]]-[[Enriched Category|categories]].
 
 > Sources: 7 Sketches Theorem 2.49, Example 2.47, 2.70, Remark 2.71, Exercise 2.50; DaoFP §20.1 ("Preorders").
 

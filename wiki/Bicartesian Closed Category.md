@@ -4,7 +4,8 @@ A **bicartesian closed category** is a [[Cartesian Closed Category]] that also h
 
 > Sources: DaoFP §6.3 ("Bicartesian Closed Categories", "Distributivity"), §10.2 ("Distributivity"), §10.7.
 
-**Distributivity theorem.** In a bicartesian closed category, $(b + c) \times a \cong b \times a + c \times a$ and $0 \times a \cong 0$.
+> [!theorem] distributivity
+> In a bicartesian closed category, $(b + c) \times a \cong b \times a + c \times a$ and $0 \times a \cong 0$.
 
 *Proof (DaoFP §10.2, via Yoneda).* For arbitrary $x$,
 

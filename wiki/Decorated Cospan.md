@@ -10,7 +10,10 @@ $$
 
 first put the two decorations side by side with $\varphi_{N,P}$, then glue along the identifications specified by $B$ using the copairing of the pushout maps. Monoidal product: coproduct cospans decorated by $\varphi_{M,N}(s, t)$ — "stacking".
 
-**Theorem 6.77.** There is a [[Hypergraph Category]] $\mathbf{Cospan}_F$ with the objects of $\mathcal{C}$ and morphisms (equivalence classes of) $F$-decorated cospans; its symmetric monoidal and hypergraph structures come from $\mathbf{Cospan}_{\mathcal{C}}$. With the constant functor $F(c) = \{\ast\}$ one recovers $\mathbf{Cospan}_{\mathcal{C}}$ ([[7S Chapter 6 Exercises#Exercise 6.78|7S Exercise 6.78]]).
+> [!theorem] 6.77
+> There is a [[Hypergraph Category]] $\mathbf{Cospan}_F$ with the objects of $\mathcal{C}$ and morphisms (equivalence classes of) $F$-decorated cospans; its symmetric monoidal and hypergraph structures come from $\mathbf{Cospan}_{\mathcal{C}}$. With the constant functor $F(c) = \{\ast\}$ one recovers $\mathbf{Cospan}_{\mathcal{C}}$ ([[7S Chapter 6 Exercises#Exercise 6.78|7S Exercise 6.78]]).
+
+^thm-6-77
 
 > Sources: 7 Sketches §6.4.2–6.4.3 (Definition 6.75, Eq. 6.76, Theorem 6.77, Exercises 6.78–6.88), §6.6; [Fon15; Fon18; BF15; BFP16; BP17]; generalization: [[Structured Cospan|structured cospans]] (Catlab).
 

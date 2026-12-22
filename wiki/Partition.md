@@ -18,7 +18,7 @@ A partition of $A$ is the same thing as a [[Surjection|surjective function]] $f 
 
 ## Partitions as equivalence relations
 
-[[Partitions Correspond to Equivalence Relations]] (Proposition 1.19): the parts are the equivalence classes, and the set of parts is the [[Quotient Set]] $A/\!\sim$.
+[[Partitions Correspond to Equivalence Relations]] ([[Partitions Correspond to Equivalence Relations#^prop-1-19|Proposition 1.19]]): the parts are the equivalence classes, and the set of parts is the [[Quotient Set]] $A/\!\sim$.
 
 ## The preorder of partitions
 

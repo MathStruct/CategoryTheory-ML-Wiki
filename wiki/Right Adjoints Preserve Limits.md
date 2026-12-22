@@ -1,6 +1,7 @@
 #theorem #proof
 
-**Theorem.** If $L \dashv R$ then $R$ preserves [[Limit|limits]]: $R(\mathrm{Lim}\,D) \cong \mathrm{Lim}(R \circ D)$ for any diagram $D$ whose limit exists ($R$ is **continuous**). Dually $L$ preserves [[Colimit|colimits]]: $L(\mathrm{Colim}\,D) \cong \mathrm{Colim}(L \circ D)$ ($L$ is **cocontinuous**).
+> [!theorem]
+> If $L \dashv R$ then $R$ preserves [[Limit|limits]]: $R(\mathrm{Lim}\,D) \cong \mathrm{Lim}(R \circ D)$ for any diagram $D$ whose limit exists ($R$ is **continuous**). Dually $L$ preserves [[Colimit|colimits]]: $L(\mathrm{Colim}\,D) \cong \mathrm{Colim}(L \circ D)$ ($L$ is **cocontinuous**).
 
 > Sources: DaoFP §10.7 ("Properties of Adjunctions"); 7 Sketches Proposition 1.111 ([[Right Adjoints Preserve Meets]]), §7.2.1 (in a topos, $- \times a$ preserves colimits); Kittenlab Lecture 9 (representables and colimits).
 
