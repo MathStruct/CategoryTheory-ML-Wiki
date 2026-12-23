@@ -1,6 +1,7 @@
 ---
 aliases:
   - "Solutions/CTfS Chapter 5 Solutions"
+items: [exercise]
 ---
 
 #exercise #solution

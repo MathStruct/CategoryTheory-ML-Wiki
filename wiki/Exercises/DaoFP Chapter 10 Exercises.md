@@ -1,6 +1,7 @@
 ---
 aliases:
   - "Solutions/DaoFP Chapter 10 Solutions"
+items: [exercise]
 ---
 
 #exercise #solution
