@@ -1,6 +1,7 @@
 ---
 aliases:
   - "Solutions/7S Chapter 7 Solutions"
+items: [exercise]
 ---
 
 #exercise #solution
