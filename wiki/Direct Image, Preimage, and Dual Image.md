@@ -12,7 +12,8 @@ Let $f : A \to B$ be a [[Function]] — think of $A$ as apples, $B$ as buckets, 
 
 Kittenlab (Lecture 14) phrases the same in terms of characteristic functions: $f^*(\chi) = \chi \circ f$ ("pullback", also "preimage"), and $f_*(\chi)(y) = [\exists x.\ \chi(x) \wedge f(x) = y]$ (its $f_*$ is 7 Sketches' $f_!$). Both preserve the ordering of subsets, making $\mathcal{P}$ a contravariant and a covariant [[Functor]] $\mathbf{Set} \to \mathbf{Pos}$.
 
-*Proof that $f^*$ is monotone* (Kittenlab): if $\chi \subseteq \chi'$ and $f^*(\chi)(x)$ holds then $\chi(f(x))$, hence $\chi'(f(x))$, hence $f^*(\chi')(x)$. $\blacksquare$
+> [!proof] that $f^*$ is monotone (Kittenlab)
+> If $\chi \subseteq \chi'$ and $f^*(\chi)(x)$ holds then $\chi(f(x))$, hence $\chi'(f(x))$, hence $f^*(\chi')(x)$. $\blacksquare$
 
 **Why it matters.** "We did not invent these mappings: they were induced by $f$. It is one of the pleasures of category theory that adjoints so often turn out to have interesting semantic interpretations." The adjoints $f_! \dashv f^* \dashv f_*$ are the [[Quantification|existential and universal quantifiers]] $\exists_f \dashv f^* \dashv \forall_f$ of [[Topos|topos]] logic (7 Sketches §7.4.4) and, at the level of [[Category|categories]], the [[Dependent Sum]] $\Sigma_f \dashv f^* \dashv \Pi_f$ [[Dependent Product]] adjoints to the [[Base Change Functor|base-change]] (DaoFP Ch. 11); for [[Database Schema|databases]], $\Sigma_F \dashv \Delta_F \dashv \Pi_F$ ([[Data Migration Functor]]).
 

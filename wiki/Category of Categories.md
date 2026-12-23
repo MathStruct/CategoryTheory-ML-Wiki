@@ -4,7 +4,8 @@
 
 > Sources: 7 Sketches Exercise 3.43, 3.82, §3.2.4 ("action in context, structure"); Kittenlab Lecture 4; DaoFP §8.5 ("Category of categories"), §9.9 ("2-category $\mathbf{Cat}$"), §10.1, §10.11; CTfS Proposition 4.1.2.25, Examples 4.1.2.26–4.1.2.35, 5.1.3.2, Proposition 4.6.5.1
 
-*Proof it is a category.* $\mathrm{id}_{\mathcal{C}}$ (identity on objects and morphisms) preserves identities and composition; the composite $F \mathbin{;} G$ of functors preserves them since each does; unitality and associativity hold pointwise because they do for functions. $\blacksquare$
+> [!proof] that it is a category
+> $\mathrm{id}_{\mathcal{C}}$ (identity on objects and morphisms) preserves identities and composition; the composite $F \mathbin{;} G$ of functors preserves them since each does; unitality and associativity hold pointwise because they do for functions. $\blacksquare$
 
 - "Size issues": to avoid paradoxes $\mathbf{Cat}$ is the category of *small* categories; "as long as we are not engaged in proofs of existence, we can ignore size problems" (DaoFP).
 - The [[Terminal Object]] of $\mathbf{Cat}$ is $\underline{\mathbf{1}}$ ([[7S Chapter 3 Exercises#Exercise 3.82|7S Exercise 3.82]]); the [[Initial Object]] is $\underline{\mathbf{0}}$; [[Product|products]] are [[Product Category|product categories]]; $\mathbf{Cat}$ is [[Cartesian Closed Category|cartesian closed]] with internal hom the [[Functor Category]] $[\mathcal{C}, \mathcal{D}]$ (DaoFP §10.1: $\mathbf{Cat}(\mathcal{C} \times \mathcal{D}, \mathcal{E}) \cong \mathbf{Cat}(\mathcal{C}, [\mathcal{D}, \mathcal{E}])$).

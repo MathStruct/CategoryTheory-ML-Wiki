@@ -7,7 +7,8 @@ A [[Function]] $f : A \to B$ is **bijective** (a **bijection**, drawn $A \xright
 > [!theorem] Kittenlab
 > A function $f : A \to B$ has an inverse — i.e. is an [[Isomorphism]] in $\mathbf{Set}$ — if and only if it is surjective and injective.
 
-*Proof.* If $f$ is surjective and injective then for each $b \in B$ there is exactly one $a$ with $f(a) = b$ (at least one by surjectivity, at most one by injectivity); define $g(b)$ to be it. Then $g \circ f = 1_A$ and $f \circ g = 1_B$. Conversely, if $g$ is an inverse then $f$ is surjective because $f(g(b)) = b$, and injective because $a \neq a'$ implies $g(f(a)) \neq g(f(a'))$, hence $f(a) \neq f(a')$. $\blacksquare$
+> [!proof]
+> If $f$ is surjective and injective then for each $b \in B$ there is exactly one $a$ with $f(a) = b$ (at least one by surjectivity, at most one by injectivity); define $g(b)$ to be it. Then $g \circ f = 1_A$ and $f \circ g = 1_B$. Conversely, if $g$ is an inverse then $f$ is surjective because $f(g(b)) = b$, and injective because $a \neq a'$ implies $g(f(a)) \neq g(f(a'))$, hence $f(a) \neq f(a')$. $\blacksquare$
 
 DaoFP stresses that in a general category an arrow that is both [[Monomorphism|mono]] and [[Epimorphism|epi]] need *not* be an isomorphism (e.g. $\mathbb{Z} \hookrightarrow \mathbb{Q}$ in monoids/rings, or dense inclusions in $\mathbf{Top}$); $\mathbf{Set}$ is special.
 

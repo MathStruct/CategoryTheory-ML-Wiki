@@ -13,7 +13,12 @@ If $f \dashv g$ is a [[Galois Connection]] then $f \mathbin{;} g : P \to P$ is a
 
 ## Galois connections from closure operators (Example 1.122)
 
-Let $\mathrm{fix}_j := \{p \in P \mid j(p) \cong p\}$, a sub-preorder of $P$; note every $j(p)$ is a fixed point. Then $j : P \to \mathrm{fix}_j$ is left adjoint to the inclusion $\iota : \mathrm{fix}_j \to P$. *Proof.* For $p \in P$, $q \in \mathrm{fix}_j$: if $j(p) \leq q$ then $p \leq j(p) \leq q$; conversely if $p \leq q$ then $j(p) \leq j(q) \cong q$. $\blacksquare$ So every closure operator arises from an adjunction — the preorder version of the fact that every [[Monad]] arises from an [[Adjunction]] via its [[Eilenberg-Moore Category|algebras]].
+Let $\mathrm{fix}_j := \{p \in P \mid j(p) \cong p\}$, a sub-preorder of $P$; note every $j(p)$ is a fixed point. Then $j : P \to \mathrm{fix}_j$ is left adjoint to the inclusion $\iota : \mathrm{fix}_j \to P$.
+
+> [!proof]
+> For $p \in P$, $q \in \mathrm{fix}_j$: if $j(p) \leq q$ then $p \leq j(p) \leq q$; conversely if $p \leq q$ then $j(p) \leq j(q) \cong q$. $\blacksquare$
+
+So every closure operator arises from an adjunction — the preorder version of the fact that every [[Monad]] arises from an [[Adjunction]] via its [[Eilenberg-Moore Category|algebras]].
 
 ## Examples
 

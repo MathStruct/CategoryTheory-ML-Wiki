@@ -36,7 +36,8 @@ For monotone $f : P \to Q$, $g : Q \to P$ the following are equivalent:
 (a) $f \dashv g$;
 (b) for all $p, q$: $p \leq g(f(p))$ and $f(g(q)) \leq q$. $\qquad (1.108)$
 
-*Proof.* Suppose $f \dashv g$. For $p \in P$ put $q := f(p)$; reflexivity $f(p) \leq q$ gives $p \leq g(q) = g(f(p))$. Similarly $f(g(q)) \leq q$ ([[7S Chapter 1 Exercises#Exercise 1.109|7S Exercise 1.109]]). Conversely assume (1.108). If $f(p) \leq q$ then by monotonicity $g(f(p)) \leq g(q)$, and $p \leq g(f(p))$, so $p \leq g(q)$. The other direction is similar. $\blacksquare$
+> [!proof]
+> Suppose $f \dashv g$. For $p \in P$ put $q := f(p)$; reflexivity $f(p) \leq q$ gives $p \leq g(q) = g(f(p))$. Similarly $f(g(q)) \leq q$ ([[7S Chapter 1 Exercises#Exercise 1.109|7S Exercise 1.109]]). Conversely assume (1.108). If $f(p) \leq q$ then by monotonicity $g(f(p)) \leq g(q)$, and $p \leq g(f(p))$, so $p \leq g(q)$. The other direction is similar. $\blacksquare$
 
 Replacing $\leq$ by $\cong$ in (1.108) recovers isomorphism. The inequalities are the preorder versions of the [[Unit and Counit of an Adjunction|unit and counit]].
 

@@ -19,7 +19,12 @@ Given bridges $\Phi : P \nrightarrow Q$ and $\Psi : Q \nrightarrow R$ between th
 
 ## Unitality (Lemma 4.27)
 
-$U_P \mathbin{;} \Phi = \Phi = \Phi \mathbin{;} U_Q$. *Proof.* Skeletality lets us prove equality by two inequalities. (i) $\Phi(p,q) = I \otimes \Phi(p, q) \leq P(p, p) \otimes \Phi(p, q) \leq \bigvee_{p_1} P(p, p_1) \otimes \Phi(p_1, q) = (U_P \mathbin{;} \Phi)(p, q)$ — unit law, $I \leq P(p,p)$ with monotonicity of $\otimes$, the join bound, and the definition (Eq. 4.28). (ii) For each $p_1$, $P(p, p_1) \otimes \Phi(p_1, q) = P(p, p_1) \otimes \Phi(p_1, q) \otimes I \leq P(p, p_1) \otimes \Phi(p_1, q) \otimes Q(q, q) \leq \Phi(p, q)$ by the profunctor inequality of [[7S Chapter 4 Exercises#Exercise 4.9|7S Exercise 4.9]] (Eq. 4.29); hence the join is $\leq \Phi(p, q)$. $\blacksquare$ ([[7S Chapter 4 Exercises#Exercise 4.30|7S Exercise 4.30]]; in $\mathbf{Bool}$ all four steps are equalities.) Associativity (Lemma 4.31, [[7S Chapter 4 Exercises#Exercise 4.32|7S Exercise 4.32]]) uses distributivity of $\otimes$ over joins and skeletality.
+$U_P \mathbin{;} \Phi = \Phi = \Phi \mathbin{;} U_Q$.
+
+> [!proof]
+> Skeletality lets us prove equality by two inequalities. (i) $\Phi(p,q) = I \otimes \Phi(p, q) \leq P(p, p) \otimes \Phi(p, q) \leq \bigvee_{p_1} P(p, p_1) \otimes \Phi(p_1, q) = (U_P \mathbin{;} \Phi)(p, q)$ — unit law, $I \leq P(p,p)$ with monotonicity of $\otimes$, the join bound, and the definition (Eq. 4.28). (ii) For each $p_1$, $P(p, p_1) \otimes \Phi(p_1, q) = P(p, p_1) \otimes \Phi(p_1, q) \otimes I \leq P(p, p_1) \otimes \Phi(p_1, q) \otimes Q(q, q) \leq \Phi(p, q)$ by the profunctor inequality of [[7S Chapter 4 Exercises#Exercise 4.9|7S Exercise 4.9]] (Eq. 4.29); hence the join is $\leq \Phi(p, q)$. $\blacksquare$ ([[7S Chapter 4 Exercises#Exercise 4.30|7S Exercise 4.30]]; in $\mathbf{Bool}$ all four steps are equalities.)
+
+Associativity (Lemma 4.31, [[7S Chapter 4 Exercises#Exercise 4.32|7S Exercise 4.32]]) uses distributivity of $\otimes$ over joins and skeletality.
 
 **Why skeletal?** Without skeletality the unit laws hold only up to $\cong$; one can either take isomorphism classes of profunctors (as for [[Cospan|cospans]]) or accept composition "up to isomorphism" — a [[2-Category|bicategory]] (Remark 4.33; DaoFP §17.8: monads in $\mathbf{Prof}$ are [[Prearrow|prearrows]]).
 

@@ -13,7 +13,8 @@ sending $x$ to the [[Presheaf]] of "the totality of views of $x$ from all possib
 > [!theorem]
 > $\mathcal{Y}$ is **fully faithful**: injective on objects, injective on arrows (faithful), and surjective on hom-sets (full) — an *embedding* of $\mathcal{C}$ into its presheaf category, though not surjective on objects.
 
-*Proof.* Substitute $F = \mathcal{C}(-, y)$ in the [[Yoneda Lemma]]: $[\mathcal{C}^{\mathrm{op}}, \mathbf{Set}](\mathcal{C}(-, x), \mathcal{C}(-, y)) \cong \mathcal{C}(x, y)$, naturally in $x, y$. The map sends $f$ to post-composition $(f \circ -)$ (`toNatural f = (f .)`) and its inverse applies a natural transformation to the identity (`fromNatural alpha = alpha id`). Post-composition preserves identities and composition, $((f \circ g) \circ -) = (f \circ -) \circ (g \circ -)$, hence also isomorphisms: $x \cong y$ iff $\mathcal{C}(-, x) \cong \mathcal{C}(-, y)$. $\blacksquare$
+> [!proof]
+> Substitute $F = \mathcal{C}(-, y)$ in the [[Yoneda Lemma]]: $[\mathcal{C}^{\mathrm{op}}, \mathbf{Set}](\mathcal{C}(-, x), \mathcal{C}(-, y)) \cong \mathcal{C}(x, y)$, naturally in $x, y$. The map sends $f$ to post-composition $(f \circ -)$ (`toNatural f = (f .)`) and its inverse applies a natural transformation to the identity (`fromNatural alpha = alpha id`). Post-composition preserves identities and composition, $((f \circ g) \circ -) = (f \circ -) \circ (g \circ -)$, hence also isomorphisms: $x \cong y$ iff $\mathcal{C}(-, x) \cong \mathcal{C}(-, y)$. $\blacksquare$
 
 "The presheaf $\mathcal{C}(-, a)$, like a hologram, encodes the totality of views of $a$; the Yoneda embedding tells us that when we combine all these individual holograms we get a perfect hologram of the whole category." The image consists of the [[Representable Functor|representable]] presheaves, which are dense: every presheaf is a [[Colimit]] of representables. $\mathbf{Cat}$ being [[Cartesian Closed Category|cartesian closed]] is what allows currying the hom-functor.
 

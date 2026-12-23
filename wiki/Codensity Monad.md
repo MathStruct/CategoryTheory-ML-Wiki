@@ -4,7 +4,8 @@ The **codensity monad** of a functor $F : \mathcal{D} \to \mathcal{C}$ is the ri
 
 > Sources: DaoFP §19.3 ("Codensity monad", "Codensity monad in Haskell"), Exercises 19.3.3–19.3.4; §14.6 (continuation passing style), §14.8 (free monads).
 
-*Proof of $T^F \cong F L$.* For any $G$: $[\mathcal{C}, \mathcal{C}](G, F L) \cong \int_c \mathcal{C}(G c, F L c) \cong \int_c \int_d \mathbf{Set}(\mathcal{D}(L c, d), \mathcal{C}(G c, F d)) \cong \int_c \int_d \mathbf{Set}(\mathcal{C}(c, F d), \mathcal{C}(G c, F d)) \cong \int_d \mathcal{C}(G F d, F d) \cong [\mathcal{D}, \mathcal{C}](G F, F) \cong [\mathcal{C}, \mathcal{C}](G, \mathrm{Ran}_F F)$ (Yoneda, adjunction, ninja Yoneda over $c$, the Ran adjunction). $\blacksquare$
+> [!proof] of $T^F \cong F L$
+> For any $G$: $[\mathcal{C}, \mathcal{C}](G, F L) \cong \int_c \mathcal{C}(G c, F L c) \cong \int_c \int_d \mathbf{Set}(\mathcal{D}(L c, d), \mathcal{C}(G c, F d)) \cong \int_c \int_d \mathbf{Set}(\mathcal{C}(c, F d), \mathcal{C}(G c, F d)) \cong \int_d \mathcal{C}(G F d, F d) \cong [\mathcal{D}, \mathcal{C}](G F, F) \cong [\mathcal{C}, \mathcal{C}](G, \mathrm{Ran}_F F)$ (Yoneda, adjunction, ninja Yoneda over $c$, the Ran adjunction). $\blacksquare$
 
 **In Haskell.** From the end formula, $\mathrm{Ran}_F F\, c = \int_d \mathbf{Set}(\mathcal{C}(c, F d), F d)$:
 ```haskell

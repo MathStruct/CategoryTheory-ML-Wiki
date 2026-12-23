@@ -27,7 +27,8 @@ $F$ is **faithful** if each $F_{c,c'}$ is [[Injection|injective]], **full** if e
 
 ^prop-fully-faithful
 
-*Proof sketch.* Let $G$ be a quasi-inverse with $\alpha : GF \cong \mathrm{id}_{\mathcal C}$. If $Ff = Ff'$ then $GFf = GFf'$, and by naturality $f = \alpha_{c'} \circ GFf \circ \alpha_c^{-1} = f'$, so $F$ is faithful; symmetrically $G$ is faithful. For fullness, given $g : Fc \to Fc'$ put $f := \alpha_{c'} \circ Gg \circ \alpha_c^{-1}$; then $GFf = Gg$ and faithfulness of $G$ gives $Ff = g$. $\blacksquare$
+> [!proof] sketch
+> Let $G$ be a quasi-inverse with $\alpha : GF \cong \mathrm{id}_{\mathcal C}$. If $Ff = Ff'$ then $GFf = GFf'$, and by naturality $f = \alpha_{c'} \circ GFf \circ \alpha_c^{-1} = f'$, so $F$ is faithful; symmetrically $G$ is faithful. For fullness, given $g : Fc \to Fc'$ put $f := \alpha_{c'} \circ Gg \circ \alpha_c^{-1}$; then $GFf = Gg$ and faithfulness of $G$ gives $Ff = g$. $\blacksquare$
 
 Conversely, a fully faithful functor that is **essentially surjective** (every $d \in \mathcal D$ is isomorphic to some $Fc$) is an equivalence (assuming choice) — this is how $\mathrm{Skel}(\mathcal C) \simeq \mathcal C$ is proved ([[Skeleton]]). Fully faithful functors reflect isomorphisms, and the [[Adjunction|right adjoint]] of an adjunction is fully faithful iff the counit is an isomorphism (a *reflective* subcategory, like preorders in categories: 7 Sketches' reachability preorder of a graph).
 

@@ -22,7 +22,8 @@ $$
 
 ^prop-5-54
 
-*Proof.* By induction over prop expressions: for $\alpha \mathbin{;} \beta$, every path from $i$ to $k$ passes through some middle port $j$ and distributivity gives $\sum_j \alpha(i,j) \ast \beta(j,k)$; for $\alpha + \beta$ no new paths appear, only reindexing.
+> [!proof]
+> By induction over prop expressions: for $\alpha \mathbin{;} \beta$, every path from $i$ to $k$ passes through some middle port $j$ and distributivity gives $\sum_j \alpha(i,j) \ast \beta(j,k)$; for $\alpha + \beta$ no new paths appear, only reindexing.
 
 > [!proposition] 5.56 (fullness)
 > Every matrix is $S(g)$ for some signal flow graph.

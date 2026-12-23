@@ -12,7 +12,8 @@ Generators: copy $\bullet\!<$, discard $\bullet$, add $>\!\circ$, zero $\circ$, 
 3. **Bialgebra** laws: copy after add = add after copies (with a swap), add-then-discard = discard both, copy-of-zero = two zeros, zero-then-discard = empty diagram.
 4. **Scalars**: $a$ then $b$ equals $ab$; $1 = \mathrm{id}$; copying then amplifying both by $a$ equals amplifying then copying; discarding after $a$ = discarding; $a$ into add from both wires = add then $a$; zero then $a$ = zero; and copy-then-$(a, b)$-then-add $= a + b$, discard-then-zero $= 0$.
 
-*Proof idea*: these suffice to rewrite any $G_R$-expression into the four-layer normal form of [[Prop of Matrices#^prop-5-56|Proposition 5.56]] (copies left, scalars middle, adds right) — details in [BE15; BS17].
+> [!proof] idea
+> These suffice to rewrite any $G_R$-expression into the four-layer normal form of [[Prop of Matrices#^prop-5-56|Proposition 5.56]] (copies left, scalars middle, adds right) — details in [BE15; BS17].
 
 **Soundness and completeness.** Two signal flow graphs represent the same matrix **iff** one can be rewritten into the other using these equations and the prop axioms: *sound* (rewriting preserves the matrix) and *complete* (equal matrices are inter-rewritable). Example 5.61: two graphs for $\binom{0}{6}$ (copy–2–3–add vs. discard/6) are transformed into each other in three steps; [[7S Chapter 5 Exercises#Exercise 5.62|7S Exercise 5.62]] does the matrices of [[7S Chapter 5 Exercises#Exercise 5.58|7S Exercise 5.58]]; [[7S Chapter 5 Exercises#Exercise 5.63|7S Exercise 5.63]] shows two graphs differ over $\mathbb{N}$ because only the equation "$0$ = discard-then-zero" can break a left-to-right path and no $0$ scalar can arise, while over $\mathbb{N}/3\mathbb{N}$ they can be simplified.
 

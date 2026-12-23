@@ -24,7 +24,12 @@ Two meets $p, q$ of the same $A$ satisfy $p \leq q$ and $q \leq p$, so $p \cong 
 
 ## Proposition 1.91 (meets of nested subsets)
 
-If $A \subseteq B \subseteq P$ both have meets then $\bigwedge B \leq \bigwedge A$. *Proof.* Let $m = \bigwedge A$, $n = \bigwedge B$. For $a \in A$ we have $a \in B$, so $n \leq a$; thus $n$ is a lower bound for $A$ and $n \leq m$. $\blacksquare$ (Dually $\bigvee A \leq \bigvee B$.)
+If $A \subseteq B \subseteq P$ both have meets then $\bigwedge B \leq \bigwedge A$.
+
+> [!proof]
+> Let $m = \bigwedge A$, $n = \bigwedge B$. For $a \in A$ we have $a \in B$, so $n \leq a$; thus $n$ is a lower bound for $A$ and $n \leq m$. $\blacksquare$
+
+(Dually $\bigvee A \leq \bigvee B$.)
 
 ## Meets that do not exist or are not unique (CTfS §4.5.1)
 
