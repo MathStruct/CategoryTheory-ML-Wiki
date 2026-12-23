@@ -1,10 +1,11 @@
 #definition #theorem
 
-**$\mathbf{Preord}$** is the [[Category]] whose objects are [[Preorder|preorders]] and whose morphisms are [[Monotone Map|monotone maps]]. Identities are monotone and composites of monotone maps are monotone (Proposition 1.70, [[7S Chapter 1 Exercises#Exercise 1.71|7S Exercise 1.71]]), so this is a category.
+**$\mathbf{Preord}$** is the [[Category]] whose objects are [[Preorder|preorders]] and whose morphisms are [[Monotone Map|monotone maps]]. Identities are monotone and composites of monotone maps are monotone ([[Monotone Map#^prop-1-70|Proposition 1.70]], [[7S Chapter 1 Exercises#Exercise 1.71|7S Exercise 1.71]]), so this is a category.
 
 > Sources: 7 Sketches Proposition 1.70, §3.2.4; Kittenlab Lecture 5; CTfS Exercise 4.1.1.6, Example 4.1.1.7, Proposition 4.1.2.6, Exercises 4.1.2.9–4.1.2.12, Example 5.1.3.3
 
-**Proposition (Kittenlab).** $\mathbf{Preord}$ is a full [[Subcategory]] of $\mathbf{Cat}$ — with the caveat that "preorder as a set with a relation" is only *isomorphic to* a thin category, not literally one; category theory ignores this distinction, since a subcategory is really any category with an injective functor into $\mathcal{C}$.
+> [!proposition] Kittenlab
+> $\mathbf{Preord}$ is a full [[Subcategory]] of $\mathbf{Cat}$ — with the caveat that "preorder as a set with a relation" is only *isomorphic to* a thin category, not literally one; category theory ignores this distinction, since a subcategory is really any category with an injective functor into $\mathcal{C}$.
 
 - $\mathbf{Preord}$ has [[Product|products]] ([[Product Preorder]]) and the [[Opposite Preorder]] gives an involution.
 - [[Isomorphism|Isomorphisms]] in $\mathbf{Preord}$ are [[Isomorphism of Preorders|isomorphisms of preorders]].

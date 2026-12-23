@@ -8,7 +8,8 @@ $$
 
 taken up to relabelling of parameters. Learners compose — the request $r$ of the second learner is the *training target* passed back to the first — and form a symmetric monoidal category $\mathbf{Learn}$ (Proposition II.4). The main theorem:
 
-> **Theorem III.2.** Fix a step size $\varepsilon > 0$ and a differentiable error function $e(x, y)$ with $\partial e / \partial x (x_0, -)$ invertible for each $x_0$. Then gradient descent and backpropagation define a faithful, injective-on-objects, strong symmetric monoidal functor
+> [!theorem] III.2
+> Fix a step size $\varepsilon > 0$ and a differentiable error function $e(x, y)$ with $\partial e / \partial x (x_0, -)$ invertible for each $x_0$. Then gradient descent and backpropagation define a faithful, injective-on-objects, strong symmetric monoidal functor
 > $$L_{\varepsilon, e} : \mathbf{Para} \longrightarrow \mathbf{Learn}$$
 > sending a parametrised function $I : P \times A \to B$ to the learner with $U_I(p, a, b) = p - \varepsilon \nabla_p E_I(p, a, b)$ and $r_I(p, a, b) = f_a\bigl(\nabla_a E_I(p, a, b)\bigr)$, where $E_I = \sum_j e(I_j(p, a), b_j)$.
 

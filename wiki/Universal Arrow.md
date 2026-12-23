@@ -4,7 +4,8 @@ A **universal arrow from $L$ to $c$** (for a functor $L : \mathcal{D} \to \mathc
 
 > Sources: DaoFP §10.6 ("Adjunctions Using Universal Arrows"), §10.8; 7 Sketches Definition 3.86/3.92 (products and limits are universal cones), §3.6 ("universal constructions"); Kittenlab Lecture 8, 11 (universal objects "with these mappings").
 
-**Theorem (DaoFP).** (1) If $L \dashv R$ then for every $c$, $(Rc, \varepsilon_c)$ is a universal arrow from $L$ to $c$. (2) Conversely, if every $c$ has a universal arrow $(t_c, \varepsilon_c)$ from $L$, then $Rc := t_c$ extends to a functor right adjoint to $L$, and the $\varepsilon_c$ are automatically natural and form the counit.
+> [!theorem] DaoFP
+> (1) If $L \dashv R$ then for every $c$, $(Rc, \varepsilon_c)$ is a universal arrow from $L$ to $c$. (2) Conversely, if every $c$ has a universal arrow $(t_c, \varepsilon_c)$ from $L$, then $Rc := t_c$ extends to a functor right adjoint to $L$, and the $\varepsilon_c$ are automatically natural and form the counit.
 
 *Proof of (1).* Naturality of $\phi_{d,c} : \mathcal{C}(Ld, c) \to \mathcal{D}(d, Rc)$ in $d$ gives, for $h : d \to d'$, the square $\phi_{d,c}(f' \circ Lh) = \phi_{d',c}(f') \circ h$. Apply the Yoneda trick with $d' := Rc$ and the identity $\mathrm{id}_{Rc}$: the upper-left corner becomes $\varepsilon_c = \phi^{-1}(\mathrm{id}_{Rc})$, the lower-right $h$, the upper-right its mate $f$, so $f = \varepsilon_c \circ Lh$; uniqueness because $\phi$ is a bijection. $\blacksquare$
 

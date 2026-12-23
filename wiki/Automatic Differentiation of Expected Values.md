@@ -21,7 +21,8 @@ AD of the deterministic parts only differentiates the branch, $-\tfrac12$, and a
 - **Probability via continuations.** A probabilistic program of type $\tau$ is interpreted in a submonad of the [[Continuation Monad]], $(\tau \to \widetilde{\mathbb R}) \to \widetilde{\mathbb R}$ (following Vákár et al. 2019, as the paper says). A sampling primitive is then *higher-order*: it receives the rest of the program, its continuation, and averages it.
 - **Derivatives at the primitives.** Each probabilistic primitive carries a built-in derivative strategy that accounts for how $\theta$ moves the distribution (Definition 4.1, Lemma 4.1). The strategies are: exact enumeration, REINFORCE (score function), and reparametrisation for continuous distributions. Composition is ordinary forward-mode AD, so the method is modular. The strategy is chosen per primitive, which makes the derivative **intensional** (Definition 3.5): equal programs written with different primitives get different, equally correct, estimators.
 
-> **Theorem 3.2, 4.3, 5.3, 6.1 (correctness, in growing languages).** For a closed term $\vdash \tilde t : \mathbb R \to \widetilde{\mathbb R}$ of the language, the ADEV translation is an unbiased derivative of $[\![\tilde t\,]\!]$. In the continuous and full languages this holds under a local domination condition. **Corollary 7.1** combines them for the full language.
+> [!theorem] correctness, in growing languages: 3.2, 4.3, 5.3, 6.1
+> For a closed term $\vdash \tilde t : \mathbb R \to \widetilde{\mathbb R}$ of the language, the ADEV translation is an unbiased derivative of $[\![\tilde t\,]\!]$. In the continuous and full languages this holds under a local domination condition. **Corollary 7.1** combines them for the full language.
 
 The prototype is a few dozen lines of Haskell ([probcomp/adev](https://github.com/probcomp/adev)). Appendix D recasts the logical-relations proof categorically.
 

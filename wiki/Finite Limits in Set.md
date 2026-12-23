@@ -1,12 +1,17 @@
 #theorem #proof #example #program
 
-**Theorem 3.95.** Let $\mathcal{J}$ be a category presented by a finite graph $(V, A, s, t)$ with equations, $V = \{v_1, \dots, v_n\}$, and $D : \mathcal{J} \to \mathbf{Set}$. Then
+> [!theorem] 3.95
+> Let $\mathcal{J}$ be a category presented by a finite graph $(V, A, s, t)$ with equations, $V = \{v_1, \dots, v_n\}$, and $D : \mathcal{J} \to \mathbf{Set}$. Then
+>
+> $$
+> \lim_{\mathcal{J}} D := \{(d_1, \dots, d_n) \mid d_i \in D(v_i) \text{ and } D(a)(d_i) = d_j \text{ for all } a : v_i \to v_j \in A\}
+> $$
+>
+> with projections $p_i(d_1, \dots, d_n) = d_i$ is a [[Limit]] of $D$.
 
-$$
-\lim_{\mathcal{J}} D := \{(d_1, \dots, d_n) \mid d_i \in D(v_i) \text{ and } D(a)(d_i) = d_j \text{ for all } a : v_i \to v_j \in A\}
-$$
+^thm-3-95
 
-with projections $p_i(d_1, \dots, d_n) = d_i$ is a [[Limit]] of $D$. "As far as limits are concerned, the equations in $\mathcal{J}$ don't matter."
+"As far as limits are concerned, the equations in $\mathcal{J}$ don't matter."
 
 > Sources: 7 Sketches §3.5.3 (Theorem 3.95, Examples 3.96, 3.99, Exercises 3.97, 3.98); DaoFP §9.5 (limits in $\mathbf{Set}$ are cones with apex $1$); Kittenlab Lecture 13–14; CTfS §2.5 (Definition 2.5.1.1, Lemma 2.5.1.14, Proposition 2.5.1.17, Exercises 2.5.1.2–2.5.1.6, 2.5.3.5)
 

@@ -4,7 +4,8 @@ A (deterministic) **finite state machine** is a quintuple $(\Sigma, S, s_0, \del
 
 > **Slogan (CTfS 3.1.2.12).** *A finite state machine is an action of a free monoid on a finite set.*
 
-**Proposition (CTfS 3.1.2.11).** For finite nonempty $\Sigma, S$, giving a function $\delta : \Sigma \times S \to S$ is equivalent to giving an action of the [[Free Monoid]] $\mathrm{List}(\Sigma)$ on $S$ ([[Monoid Action]]).
+> [!proposition] CTfS 3.1.2.11
+> For finite nonempty $\Sigma, S$, giving a function $\delta : \Sigma \times S \to S$ is equivalent to giving an action of the [[Free Monoid]] $\mathrm{List}(\Sigma)$ on $S$ ([[Monoid Action]]).
 
 *Proof.* An action $\circlearrowleft$ of $\mathrm{List}(\Sigma)$ restricts to $\delta(\sigma, s) := [\sigma] \circlearrowleft s$ on one-letter words. Conversely, given $\delta$, define the action of a word by recursion: $[\,] \circlearrowleft s := s$ and $[\sigma_1, \dots, \sigma_n] \circlearrowleft s := [\sigma_1, \dots, \sigma_{n-1}] \circlearrowleft \delta(\sigma_n, s)$. This satisfies the two action laws, and the two constructions are mutually inverse ([[CTfS Chapter 3 Exercises#Exercise 3.1.2.13|CTfS Exercise 3.1.2.13]]). Conceptually this is the universal property of the free monoid, $\mathbf{Mon}(\mathrm{List}(\Sigma), \mathrm{End}(S)) \cong \mathbf{Set}(\Sigma, \mathrm{End}(S))$, combined with [[Currying]]. $\blacksquare$
 

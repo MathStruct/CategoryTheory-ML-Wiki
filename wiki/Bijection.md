@@ -4,7 +4,8 @@ A [[Function]] $f : A \to B$ is **bijective** (a **bijection**, drawn $A \xright
 
 > Sources: 7 Sketches Definition 1.22; Kittenlab Lecture 2 (theorem and proof); DaoFP §3.1.
 
-**Theorem (Kittenlab).** A function $f : A \to B$ has an inverse — i.e. is an [[Isomorphism]] in $\mathbf{Set}$ — if and only if it is surjective and injective.
+> [!theorem] Kittenlab
+> A function $f : A \to B$ has an inverse — i.e. is an [[Isomorphism]] in $\mathbf{Set}$ — if and only if it is surjective and injective.
 
 *Proof.* If $f$ is surjective and injective then for each $b \in B$ there is exactly one $a$ with $f(a) = b$ (at least one by surjectivity, at most one by injectivity); define $g(b)$ to be it. Then $g \circ f = 1_A$ and $f \circ g = 1_B$. Conversely, if $g$ is an inverse then $f$ is surjective because $f(g(b)) = b$, and injective because $a \neq a'$ implies $g(f(a)) \neq g(f(a'))$, hence $f(a) \neq f(a')$. $\blacksquare$
 

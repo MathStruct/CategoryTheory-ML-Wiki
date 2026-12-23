@@ -43,8 +43,8 @@ Replacing $\leq$ by $\cong$ in (1.108) recovers isomorphism. The inequalities ar
 ## Basic theory
 
 - **Uniqueness**: a right (or left) adjoint, if it exists, is unique up to equivalence: $g(q) \cong g'(q)$ for all $q$ ([[7S Chapter 1 Exercises#Exercise 1.110|7S Exercise 1.110]]; proof: $g(q) \leq g'(f(g(q))) \leq g'(q)$).
-- **[[Right Adjoints Preserve Meets]]**, left adjoints preserve joins (Proposition 1.111). Hence left adjoints have no [[Generative Effect]].
-- **[[Adjoint Functor Theorem for Preorders]]** (Theorem 1.115): if $Q$ has all meets, $g : Q \to P$ is a right adjoint iff it preserves meets; dually for joins. DaoFP §10.8 presents the same fact as Freyd's adjoint functor theorem in a preorder.
+- **[[Right Adjoints Preserve Meets]]**, left adjoints preserve joins ([[Right Adjoints Preserve Meets#^prop-1-111|Proposition 1.111]]). Hence left adjoints have no [[Generative Effect]].
+- **[[Adjoint Functor Theorem for Preorders]]** ([[Adjoint Functor Theorem for Preorders#^thm-1-115|Theorem 1.115]]): if $Q$ has all meets, $g : Q \to P$ is a right adjoint iff it preserves meets; dually for joins. DaoFP §10.8 presents the same fact as Freyd's adjoint functor theorem in a preorder.
 - The composite $f \mathbin{;} g : P \to P$ is a [[Closure Operator]], and $g \mathbin{;} f$ an [[Interior Operator]] ([[7S Chapter 1 Exercises#Exercise 1.119|7S Exercise 1.119]]).
 - Galois connections relate different models of computation states in program analysis (abstract interpretation, [NNH99]).
 

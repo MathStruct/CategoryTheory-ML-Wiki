@@ -13,7 +13,10 @@ An object so equipped is a **special commutative Frobenius monoid** (Carboni–W
 
 Define the **spider** $s_{m,n} : X^{\otimes m} \to X^{\otimes n}$ as $(m - 1)$ mergers followed by $(n-1)$ splitters (with $\eta$/$\varepsilon$ when $m = 0$ or $n = 0$), drawn as a dot with $m$ legs on the left and $n$ on the right. **Theorem 6.55.** Any map $X^{\otimes m} \to X^{\otimes n}$ built from spiders and symmetries by composition and $\otimes$ whose string diagram is *connected* equals $s_{m,n}$. So "a Frobenius monoid is a *spiderable* wire": the result of combining $\mu, \eta, \delta, \varepsilon, \sigma$ is just "how many in's and how many out's" — two spiders sharing a leg fuse into one. Consequently two such morphisms are equal iff their diagrams connect the same ports ([[7S Chapter 6 Exercises#Exercise 6.57|7S Exercise 6.57]]): the Frobenius structure captures **connectivity**.
 
-**Theorem 6.58.** The [[Prop]] presented by generators $\mu, \eta, \delta, \varepsilon$ (arities $2 \to 1$, $0 \to 1$, $1 \to 2$, $1 \to 0$) and the nine Frobenius equations is equivalent, as a symmetric monoidal category, to $\mathbf{Cospan}_{\mathbf{FinSet}}$: ideal wires, connectivity, [[Cospan|cospans]] and Frobenius structures are "all intimately related". Cospans form the theory of hypergraph categories.
+> [!theorem] 6.58
+> The [[Prop]] presented by generators $\mu, \eta, \delta, \varepsilon$ (arities $2 \to 1$, $0 \to 1$, $1 \to 2$, $1 \to 0$) and the nine Frobenius equations is equivalent, as a symmetric monoidal category, to $\mathbf{Cospan}_{\mathbf{FinSet}}$: ideal wires, connectivity, [[Cospan|cospans]] and Frobenius structures are "all intimately related". Cospans form the theory of hypergraph categories.
+
+^thm-6-58
 
 ## Examples
 

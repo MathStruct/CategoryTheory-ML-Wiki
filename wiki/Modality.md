@@ -10,10 +10,11 @@ That is, $j$ is a [[Closure Operator]] on each poset of truth values $\Omega(U)$
 
 > Sources: 7 Sketches §7.4.5, Definition 7.69, Proposition 7.71, Exercises 7.70, 7.72; §1.4.4, Example 1.123 (modal operators as closure operators); §7.5.3 (the modality $@_t$).
 
-**Proposition 7.71.** For a fixed proposition $p \in |\Omega|$, each of the following is a modality:
-(a) $q \mapsto (p \Rightarrow q)$ — "assuming $p$, ...";
-(b) $q \mapsto p \vee q$ — "... or $p$" (the closed modality);
-(c) $q \mapsto (q \Rightarrow p) \Rightarrow p$ — for $p = \mathsf{false}$ this is double negation $\neg\neg$.
+> [!proposition] 7.71
+> For a fixed proposition $p \in |\Omega|$, each of the following is a modality:
+> (a) $q \mapsto (p \Rightarrow q)$ — "assuming $p$, ...";
+> (b) $q \mapsto p \vee q$ — "... or $p$" (the closed modality);
+> (c) $q \mapsto (q \Rightarrow p) \Rightarrow p$ — for $p = \mathsf{false}$ this is double negation $\neg\neg$.
 
 Example ([[7S Chapter 7 Exercises#Exercise 7.72|7S Exercise 7.72]]): with $S$ the sheaf of people and $j$ = "assuming Bob is in San Diego", $j(p(s))$ is the set of times at which either Bob is not in San Diego or $s$ likes the weather; $p(s) \leq j(p(s))$, $j$ is idempotent, and $j$ preserves $\wedge$.
 

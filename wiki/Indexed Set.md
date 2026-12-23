@@ -13,7 +13,8 @@ For a set $A$, an **$A$-indexed set** is a family $\{S_a\}_{a \in A}$ of sets, o
 
 ## Indexed sets are sets over the index
 
-**Theorem** ([[CTfS Chapter 2 Exercises#Exercise 2.7.6.14|CTfS Exercise 2.7.6.14]]). $A$-indexed sets are equivalent to relative sets over $A$, i.e. $\mathbf{Set}^A \simeq \mathbf{Set}_{/A}$ ([[Slice Category]]).
+> [!theorem] [[CTfS Chapter 2 Exercises#Exercise 2.7.6.14|CTfS Exercise 2.7.6.14]]
+> $A$-indexed sets are equivalent to relative sets over $A$, i.e. $\mathbf{Set}^A \simeq \mathbf{Set}_{/A}$ ([[Slice Category]]).
 
 *Proof.* Given $\{S_a\}$, form the disjoint union $E := \coprod_{a \in A} S_a = \{(a, s) \mid s \in S_a\}$ with projection $\pi(a, s) = a$. Given $\pi : E \to A$, take fibers $S_a := \pi^{-1}(a)$. A family of maps $f_a$ assembles to a map $\coprod f_a$ over $A$, and a map over $A$ restricts to the fibers. Taking fibers of a disjoint union returns the original family, and the disjoint union of the fibers of $\pi$ is isomorphic to $E$ over $A$ (not literally equal — hence *equivalence*, not isomorphism). $\blacksquare$
 

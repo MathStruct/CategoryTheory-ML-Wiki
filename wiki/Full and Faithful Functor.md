@@ -22,7 +22,10 @@ $F$ is **faithful** if each $F_{c,c'}$ is [[Injection|injective]], **full** if e
 
 ## Equivalences
 
-**Proposition (CTfS 4.3.4.15).** An [[Equivalence of Categories]] is fully faithful.
+> [!proposition] CTfS 4.3.4.15
+> An [[Equivalence of Categories]] is fully faithful.
+
+^prop-fully-faithful
 
 *Proof sketch.* Let $G$ be a quasi-inverse with $\alpha : GF \cong \mathrm{id}_{\mathcal C}$. If $Ff = Ff'$ then $GFf = GFf'$, and by naturality $f = \alpha_{c'} \circ GFf \circ \alpha_c^{-1} = f'$, so $F$ is faithful; symmetrically $G$ is faithful. For fullness, given $g : Fc \to Fc'$ put $f := \alpha_{c'} \circ Gg \circ \alpha_c^{-1}$; then $GFf = Gg$ and faithfulness of $G$ gives $Ff = g$. $\blacksquare$
 

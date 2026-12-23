@@ -140,7 +140,7 @@ Both represent $(1\ 1\ 1) : 1 \to 3$; yes, equal — coassociativity of copy ([[
 
 [[7S Chapter 5 Exercises#Exercise 5.58|Exercise 5.58]]
 
-1. Three inputs: discard the first, pass the second, amplify the third by 2, add all into one output (or, minimally: discard input 1, amplify input 3 by 2, add). 2. Discard both inputs; two zero outputs. 3. Copy each of the two inputs three times, amplify by $1, 2, 3$ resp. $4, 5, 6$, permute, and add pairwise into three outputs (the four-layer normal form of [[Prop of Matrices|Proposition 5.56]]).
+1. Three inputs: discard the first, pass the second, amplify the third by 2, add all into one output (or, minimally: discard input 1, amplify input 3 by 2, add). 2. Discard both inputs; two zero outputs. 3. Copy each of the two inputs three times, amplify by $1, 2, 3$ resp. $4, 5, 6$, permute, and add pairwise into three outputs (the four-layer normal form of [[Prop of Matrices#^prop-5-56|Proposition 5.56]]).
 
 > Sources: 7 Sketches, Exercise 5.58 and Solution A.5.
 
@@ -148,7 +148,7 @@ Both represent $(1\ 1\ 1) : 1 \to 3$; yes, equal — coassociativity of copy ([[
 
 #proof — [[7S Chapter 5 Exercises#Exercise 5.59|Exercise 5.59]]
 
-Layer 1: $g_1 := c_n + \cdots + c_n : m \to mn$ where $c_n : 1 \to n$ makes $n$ copies (composite of copies with identities). Layer 2: $g_2 := \sum_{i,j} s_{M(i,j)} : mn \to mn$, scalars in row-major order. Layer 3: $g_3$, a permutation of swaps and identities sending the $(i-1)n + j$-th wire to the $(j-1)m + i$-th. Layer 4: $g_4 := a_m + \cdots + a_m : mn \to n$ where $a_m : m \to 1$ adds $m$ inputs. By Proposition 5.54 there is exactly one path from input $i$ to output $j$, carrying scalar $M(i,j)$, so $S(g_1 \mathbin{;} g_2 \mathbin{;} g_3 \mathbin{;} g_4) = M$.
+Layer 1: $g_1 := c_n + \cdots + c_n : m \to mn$ where $c_n : 1 \to n$ makes $n$ copies (composite of copies with identities). Layer 2: $g_2 := \sum_{i,j} s_{M(i,j)} : mn \to mn$, scalars in row-major order. Layer 3: $g_3$, a permutation of swaps and identities sending the $(i-1)n + j$-th wire to the $(j-1)m + i$-th. Layer 4: $g_4 := a_m + \cdots + a_m : mn \to n$ where $a_m : m \to 1$ adds $m$ inputs. By [[Prop of Matrices#^prop-5-54|Proposition 5.54]] there is exactly one path from input $i$ to output $j$, carrying scalar $M(i,j)$, so $S(g_1 \mathbin{;} g_2 \mathbin{;} g_3 \mathbin{;} g_4) = M$.
 
 > Sources: 7 Sketches, Exercise 5.59 and Solution A.5.
 
@@ -164,7 +164,7 @@ E.g. for $\binom{0}{1}{2}$: "discard input 1, add inputs 2 and (input 3 amplifie
 
 #proof — [[7S Chapter 5 Exercises#Exercise 5.63|Exercise 5.63]]
 
-1. One graph has a path from an input to an output that the other lacks. The only equation of Theorem 5.60 that breaks a left-to-right path is "$0$ = discard-then-zero", which requires a $0$ scalar; no $0$ appears and products/sums of nonzero naturals are nonzero, so the path cannot be removed. 2. Replacing $3$ by $0$, the scalars become $0$ = discard-then-zero, and the diagram simplifies (using the bialgebra and unit laws) to a graph with the surviving $5$-amplification only.
+1. One graph has a path from an input to an output that the other lacks. The only equation of [[Prop of Matrices#^thm-5-60|Theorem 5.60]] that breaks a left-to-right path is "$0$ = discard-then-zero", which requires a $0$ scalar; no $0$ appears and products/sums of nonzero naturals are nonzero, so the path cannot be removed. 2. Replacing $3$ by $0$, the scalars become $0$ = discard-then-zero, and the diagram simplifies (using the bialgebra and unit laws) to a graph with the surviving $5$-amplification only.
 
 > Sources: 7 Sketches, Exercise 5.63 and Solution A.5.
 

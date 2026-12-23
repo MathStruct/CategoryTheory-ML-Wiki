@@ -12,7 +12,8 @@ A function $f : X \to Y$ is **smooth** (Definition 3) when $f \circ \varphi$ is 
 
 ## Why not manifolds: no space of smooth functions
 
-> **Huot, Staton & Vákár, Theorems 4 and 5.** Neither $\mathbf{CartSp}$ (the spaces $\mathbb R^n$ and smooth maps) nor $\mathbf{Man}$ (smooth manifolds) is cartesian closed.
+> [!theorem] Huot, Staton & Vákár, Theorems 4 and 5
+> Neither $\mathbf{CartSp}$ (the spaces $\mathbb R^n$ and smooth maps) nor $\mathbf{Man}$ (smooth manifolds) is cartesian closed.
 
 The obstruction is dimension: $C^\infty(\mathbb R, \mathbb R)$ is infinite-dimensional and cannot be a finite-dimensional manifold. Diffeological spaces have function spaces for free:
 
@@ -24,9 +25,11 @@ The obstruction is dimension: $C^\infty(\mathbb R, \mathbb R)$ is infinite-dimen
 
 A differentiable programming language with higher-order functions (`map`, `fold`, closures, functions passed to an optimiser) needs a semantics with function types and smoothness at once; $\mathbf{Diff}$ is one. Huot, Staton & Vákár interpret forward-mode AD as a **macro** $\vec{\mathcal D}$ on terms that replaces each real by a dual number (value, tangent).
 
-> **Theorem 1 (semantic correctness of $\vec{\mathcal D}$, limited).** For a term $x_1, \ldots, x_n : \mathrm{real} \vdash t : \mathrm{real}$, $[\![\vec{\mathcal D}(t)]\!]$ is the dual-number representation of $[\![t]\!]$: on inputs $(f_i, \nabla f_i)$ it returns $(f;[\![t]\!], \nabla(f;[\![t]\!]))$.
->
-> **Theorem 2 (full).** For ground result types and first-order contexts, $\vec{\mathcal D}$ coincides with the **tangent bundle functor**, even if $t$ uses higher-order functions internally.
+> [!theorem] 1 (semantic correctness of $\vec{\mathcal D}$, limited)
+> For a term $x_1, \ldots, x_n : \mathrm{real} \vdash t : \mathrm{real}$, $[\![\vec{\mathcal D}(t)]\!]$ is the dual-number representation of $[\![t]\!]$: on inputs $(f_i, \nabla f_i)$ it returns $(f;[\![t]\!], \nabla(f;[\![t]\!]))$.
+
+> [!theorem] 2 (full)
+> For ground result types and first-order contexts, $\vec{\mathcal D}$ coincides with the **tangent bundle functor**, even if $t$ uses higher-order functions internally.
 
 The proof is a [[Logical Relations|logical relation]], built by *categorical gluing* over $\mathbf{Diff}$: the higher-order intermediate steps are smooth maps between function spaces, which only a cartesian closed setting can express.
 

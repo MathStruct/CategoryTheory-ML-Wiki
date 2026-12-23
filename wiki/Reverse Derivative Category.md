@@ -19,7 +19,8 @@ linearity in the second argument; and symmetry of mixed partials. In $\mathbf{Sm
 
 ## The theorem that makes autodiff correct
 
-> **Proposition** (Cockett et al. Prop. 31; Cruttwell et al. Prop. 2.7). If $\mathcal C$ is a CRDC, there is a functor $R : \mathcal C \to \mathbf{Lens}(\mathcal C)$ sending $f : A \to B$ to the lens $(f, R[f]) : (A, A) \to (B, B)$.
+> [!proposition] Cockett et al. Prop. 31; Cruttwell et al. Prop. 2.7
+> If $\mathcal C$ is a CRDC, there is a functor $R : \mathcal C \to \mathbf{Lens}(\mathcal C)$ sending $f : A \to B$ to the lens $(f, R[f]) : (A, A) \to (B, B)$.
 
 Functoriality of $R$ *is* axiom [RD.5]: $R[f \mathbin{;} g]$ is the lens composite of $R[f]$ and $R[g]$ ([[Lens]]). So defining a reverse derivative for each primitive and composing lenses gives the reverse derivative of the whole program — "define an `rrule` per primitive and let the AD system compose them" is the statement that $R$ is a functor. Applying the [[Para Construction]] gives
 

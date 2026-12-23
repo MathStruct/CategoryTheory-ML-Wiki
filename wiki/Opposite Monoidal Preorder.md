@@ -1,6 +1,7 @@
 #theorem #proof
 
-**Proposition 2.38.** If $(X, \leq, I, \otimes)$ is a [[Symmetric Monoidal Preorder]], then so is its opposite $(X, \geq, I, \otimes)$, i.e. the [[Opposite Preorder]] with the same unit and product.
+> [!proposition] 2.38
+> If $(X, \leq, I, \otimes)$ is a [[Symmetric Monoidal Preorder]], then so is its opposite $(X, \geq, I, \otimes)$, i.e. the [[Opposite Preorder]] with the same unit and product.
 
 > Sources: 7 Sketches Proposition 2.38, Exercises 2.39, 2.40.
 

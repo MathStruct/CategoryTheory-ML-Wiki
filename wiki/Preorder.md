@@ -26,7 +26,10 @@ A **preorder** (short for *preordered set*) is a pair $(X, \leq)$. If $x \leq y$
 
 ## Preorders as categories (Kittenlab Lecture 5, 7 Sketches §3.2.3)
 
-**Theorem.** Every preorder $(X, \leq)$ gives a [[Category]] with objects $X$, exactly one morphism $x \to y$ if $x \leq y$ and none otherwise. Conversely a category with at most one morphism between any two objects ("thin") is a preorder — a morphism $x \to y$ *witnesses* $x \leq y$; reflexivity is the identity, transitivity is composition. Preorders and [[Free Category|free categories]] are two ends of a spectrum (7 Sketches §3.2.3).
+> [!theorem]
+> Every preorder $(X, \leq)$ gives a [[Category]] with objects $X$, exactly one morphism $x \to y$ if $x \leq y$ and none otherwise. Conversely a category with at most one morphism between any two objects ("thin") is a preorder — a morphism $x \to y$ *witnesses* $x \leq y$; reflexivity is the identity, transitivity is composition.
+
+Preorders and [[Free Category|free categories]] are two ends of a spectrum (7 Sketches §3.2.3).
 
 [[Functor|Functors]] between preorders are exactly [[Monotone Map|monotone maps]], and $\mathbf{Preord}$ is a full subcategory of $\mathbf{Cat}$ — up to the subtlety that a preorder-as-data is only *isomorphic to*, not literally, a category (see [[Subcategory]]). [[Natural Transformation|Natural transformations]] between monotone maps $f, g : P \to Q$ exist iff $f(x) \leq g(x)$ pointwise (Kittenlab Lecture 7). The functors $\mathbf{Preord} \rightleftarrows \mathbf{Cat}$ and $\mathbf{Set} \rightleftarrows \mathbf{Preord}$ (discrete/codiscrete/underlying) are listed in [[Monotone Map]].
 

@@ -22,13 +22,15 @@ For a standard statistical model (finite outputs, so no velocity) $\mathcal A_F(
   which is what makes $\mathcal A$ a functor: $\mathcal A_{G \circ F}(h) = g^F + F^\sharp(g^G + G^\sharp h) = \mathcal A_F(\mathcal A_G(h))$.
 - **The functor.** Its target is $\mathbf{AffCone}$: cones of positive semidefinite metrics $\mathrm{PSD}(X)$ and positive affine maps (Definitions 17–18). The affine part $g^F$ is the score, the linear part $F^\sharp$ the velocity.
 
-> **Theorem 2.** $\mathcal A : J\mathbf{FinTrace}^{\mathrm{op}} \to \mathbf{AffCone}$ is a functor, invariant under trace isomorphisms, with $\mathcal A_{F \otimes G}(f \oplus h) = \mathcal A_F(f) \oplus \mathcal A_G(h)$, copying adding metrics, discarding giving $0$, the Fisher metric recovered as $g^F = \mathcal A_F(0)$, the ordinary pullback for deterministic maps, and $\mathcal A$ **lax symmetric monoidal**.
+> [!theorem] 2
+> $\mathcal A : J\mathbf{FinTrace}^{\mathrm{op}} \to \mathbf{AffCone}$ is a functor, invariant under trace isomorphisms, with $\mathcal A_{F \otimes G}(f \oplus h) = \mathcal A_F(f) \oplus \mathcal A_G(h)$, copying adding metrics, discarding giving $0$, the Fisher metric recovered as $g^F = \mathcal A_F(0)$, the ordinary pullback for deterministic maps, and $\mathcal A$ **lax symmetric monoidal**.
 
 The geometry is the one of Figure 1. The program $(\alpha, \beta) \vdash b \leftarrow \mathrm{flip}(\alpha);\ \text{if } b \text{ then return}(1 + \beta) \text{ else return}(0)$ gets the metric $\mathrm{diag}\bigl(\sigma(\alpha)(1 - \sigma(\alpha)),\ \kappa\,\sigma(\alpha)\bigr)$. Its two specialisations, $\beta = 0$ (a biased coin, pure Fisher geometry) and $\alpha = 0$ (a fair coin choosing between $0$ and $1 + \beta$, pure velocity), embed into it as submanifolds that meet transversally. In general the space of programs with a fixed trace space is isometric to a radius-2 hypersurface in a product of cones (Theorem 3), which is why the geometry is locally spherical.
 
 ## The price: geometry depends on how the program is written
 
-> **Corollary 2 and Example 1.** The score-velocity metric is invariant under trace isomorphisms, but it is **not extensional**: two presentations of the same kernel can have different metrics. A constant output $0$, written with no randomness, has $G = 0$. Written as "flip a coin with log-odds $\theta$, ignore it, return $0$", it has $G = \sigma(\theta)(1 - \sigma(\theta)) \ne 0$.
+> [!corollary] 2 (and Example 1)
+> The score-velocity metric is invariant under trace isomorphisms, but it is **not extensional**: two presentations of the same kernel can have different metrics. A constant output $0$, written with no randomness, has $G = 0$. Written as "flip a coin with log-odds $\theta$, ignore it, return $0$", it has $G = \sigma(\theta)(1 - \sigma(\theta)) \ne 0$.
 
 The paper proves that the compositional desiderata (Fisher for models, pullback for deterministic maps, functoriality) *force* this intensionality (§1). Unused randomness is the same reason $\mathbf{FinTrace}$ fails to be Markov. The extensional geometry of the output distribution is related by a **three-level inequality** (Theorem 10, from the trace data-processing inequality, Theorem 9):
 
@@ -51,7 +53,7 @@ On regular finite atomic families the first inequality is an equality (Corollary
 
 ## Relation to statistical games and to Lenticulum
 
-- **Two chain rules of the same shape.** $g^{G \circ F} = g^F + F^\sharp g^G$ for the metric and $F^{dc} = \mathbb E_{d'}[F^c] + F^d(c_*\pi)$ for the free energy of a [[Statistical Game]] (Theorem 23). In both, a local term is added to a downstream term transported back along the first stage. Both constructions are **lax**: here monoidally (Theorem 2(9)), there in the gradient assignment (AutoBayes Remark 30). Whether one is an instance of the other is not settled here.
+- **Two chain rules of the same shape.** $g^{G \circ F} = g^F + F^\sharp g^G$ for the metric and $F^{dc} = \mathbb E_{d'}[F^c] + F^d(c_*\pi)$ for the free energy of a [[Statistical Game]] ([[Statistical Game#^thm-23|Theorem 23]]). In both, a local term is added to a downstream term transported back along the first stage. Both constructions are **lax**: here monoidally (Theorem 2(9)), there in the gradient assignment (AutoBayes Remark 30). Whether one is an instance of the other is not settled here.
 - **Score and velocity in Lenticulum.** For a Lenticulum.jl factor with Gaussian noise, the Fisher metric in the parameters is $J^\top Q^{-1} J$, the velocity part with $h = Q^{-1}$ ([[Fisher Information Metric]]). A factor that also samples discrete choices would add a score part. The vector energy of [Scalar and Multivariate Energy](https://mathstruct.org/Lenticulum.jl/Foundations/Scalar-and-Multivariate-Energy) §6 keeps the Jacobian $J$ for exactly this purpose. That §8 lists its scalarisation choices as forks of the theory matches the intensionality found here: geometry depends on presentation.
 
 ````tabs

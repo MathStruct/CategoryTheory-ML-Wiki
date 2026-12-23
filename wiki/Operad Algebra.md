@@ -8,7 +8,12 @@ An **algebra** for an [[Operad]] $\mathcal{O}$ is an operad functor $F : \mathca
 
 **Subsets as an algebra** (CTfS Example 5.4.2.6, Application 5.4.2.7). On the operad of relations, $S(x) = \mathcal{P}(x)$ is an algebra: given a relation $R \subseteq \prod_i x_i \times y$ and subsets $x'_i \subseteq x_i$, take the image in $y$ of the tuples of $R$ whose inputs lie in the $x'_i$. Read as *survival*: the super-entity survives exactly the phenomena that translate into phenomena every sub-entity survives. Materials and their strengths are two algebras on one operad, and a morphism of algebras relates them ([[Operad]]).
 
-**Proposition 6.101.** $\mathbf{Cospan}$-algebras are equivalent to [[Hypergraph Category|hypergraph props]] — so $\mathbf{Cospan}$ is "the theory of hypergraph categories" (cf. [[Frobenius Monoid|Theorem 6.58]]). Advantages of the operadic view: every hypergraph prop arises (decorated cospans give only some), and one may vary the operad ($\mathbf{Cospan}$ → cobordisms → wiring diagrams without passing wires) to get different compositionality rules. Compare: [[Monoid Object|monoid objects]] are algebras of the prop "theory of monoids" (Remark 5.74); Catlab's `oapply(diagram, fillers)` evaluates an operad algebra — for finite relations, [[Petri Net|Petri nets]], dynamical systems, or circuits — on an [[Undirected Wiring Diagram]].
+> [!proposition] 6.101
+> $\mathbf{Cospan}$-algebras are equivalent to [[Hypergraph Category|hypergraph props]] — so $\mathbf{Cospan}$ is "the theory of hypergraph categories" (cf. [[Frobenius Monoid#^thm-6-58|Theorem 6.58]]).
+
+^prop-6-101
+
+Advantages of the operadic view: every hypergraph prop arises (decorated cospans give only some), and one may vary the operad ($\mathbf{Cospan}$ → cobordisms → wiring diagrams without passing wires) to get different compositionality rules. Compare: [[Monoid Object|monoid objects]] are algebras of the prop "theory of monoids" (Remark 5.74); Catlab's `oapply(diagram, fillers)` evaluates an operad algebra — for finite relations, [[Petri Net|Petri nets]], dynamical systems, or circuits — on an [[Undirected Wiring Diagram]].
 
 ````tabs
 tab: Julia

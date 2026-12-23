@@ -23,7 +23,8 @@ The pair is **exact** when $c'_\pi = c^\dagger_\pi$ is the [[Bayesian Inversion]
 
 ## The chain rule: Bayesian inversion is functorial
 
-> **Theorem** (St Clere Smithe 5.2; Braithwaite et al. Proposition 11; AutoBayes Theorem 13). If $(c, c^\dagger)$ and $(d, d^\dagger)$ are exact, their composite is exact: $(c \mathbin{;} d)^\dagger_\pi = d^\dagger_{c_*\pi} \mathbin{;} c^\dagger_\pi$, up to [[Almost-Sure Equality|almost-sure equality]]. Hence Bayesian inversion is a functor $\mathcal C \to \mathbf{BLens}(\mathcal C)$ — a section of the lens fibration, exact on supports (Braithwaite et al. Theorem 20).
+> [!theorem] St Clere Smithe 5.2; Braithwaite et al. Proposition 11; AutoBayes Theorem 13
+> If $(c, c^\dagger)$ and $(d, d^\dagger)$ are exact, their composite is exact: $(c \mathbin{;} d)^\dagger_\pi = d^\dagger_{c_*\pi} \mathbin{;} c^\dagger_\pi$, up to [[Almost-Sure Equality|almost-sure equality]]. Hence Bayesian inversion is a functor $\mathcal C \to \mathbf{BLens}(\mathcal C)$ — a section of the lens fibration, exact on supports (Braithwaite et al. Theorem 20).
 
 The practical content: attach an **approximate** backward kernel to each part of a model locally; the composite is automatically a *correctly structured* approximate posterior for the whole model, even though it is not the exact one. This is "define an `rrule` per primitive and let the AD system compose them", for inference.
 

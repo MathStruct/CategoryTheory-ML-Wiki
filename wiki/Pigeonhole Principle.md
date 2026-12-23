@@ -1,6 +1,7 @@
 #theorem #proof #example #program
 
-**Theorem.** If $X$ and $Y$ are [[Finite Set|finite sets]] and $X$ has larger [[Cardinality]] than $Y$, then for any function $f : X \to Y$ there exist distinct $x, x' \in X$ with $f(x) = f(x')$. In other words, $f$ is not [[Injection|injective]].
+> [!theorem]
+> If $X$ and $Y$ are [[Finite Set|finite sets]] and $X$ has larger [[Cardinality]] than $Y$, then for any function $f : X \to Y$ there exist distinct $x, x' \in X$ with $f(x) = f(x')$. In other words, $f$ is not [[Injection|injective]].
 
 > Source: Kittenlab Lecture 2.
 

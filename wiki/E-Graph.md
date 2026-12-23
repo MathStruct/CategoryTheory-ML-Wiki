@@ -16,7 +16,8 @@ For a signature $\Sigma$, the terms $T(\Sigma)$ form the [[Initial Algebra]] of 
 
 Suciu, Wang and Zhang make the folklore precise. An e-graph **is** a deterministic, reachable *tree automaton* $G = \langle Q, \Sigma, \Delta \rangle$ without final states (Definition 3): states are e-classes, transitions $f(c_1, \dots, c_k) \to c$ are e-nodes, and a term is represented by $c$ iff the automaton accepts it at $c$. Equivalently, $G$ is a finite **partial $\Sigma$-algebra**, and "the e-class of $t$" is the unique (partial) homomorphism out of the initial algebra. Its semantics is the induced **partial congruence relation** $\approx_G$ (Definition 5) — symmetric, transitive, congruent and closed under subterms — and the correspondence is exact:
 
-> **Theorem 6.** For every partial congruence $\approx$ on $T(\Sigma)$ there is a unique e-graph $G$ with $\approx_G \;=\; \approx$.
+> [!theorem] 6
+> For every partial congruence $\approx$ on $T(\Sigma)$ there is a unique e-graph $G$ with $\approx_G \;=\; \approx$.
 
 So an e-graph is to a congruence what a minimal automaton is to a regular language: a canonical finite presentation. E-graph homomorphisms, when they exist, are unique (Lemma 11) and order e-graphs by "represents more equalities".
 
@@ -24,7 +25,8 @@ So an e-graph is to a congruence what a minimal automaton is to a regular langua
 
 Given a set $R$ of rewrite rules $u \approx v$, **equality saturation** repeatedly matches a left-hand side, adds the right-hand side, merges, and rebuilds — never deleting anything. Semantically this is iteration of a monotone, inflationary operator on e-graphs ordered by $\sqsubseteq$, and the result is its least fixed point ([[Least Fixed Point]]):
 
-> **Theorem 19.** The immediate-consequence-and-rebuild operator has a least fixed point above $G$, namely $\mathrm{EqSat}(R, G) = \bigsqcup_{i \ge 0} \mathrm{ICOR}^{(i)}(G)$, and it is a **universal model** of $R$ and $G$ (Definition 13).
+> [!theorem] 19
+> The immediate-consequence-and-rebuild operator has a least fixed point above $G$, namely $\mathrm{EqSat}(R, G) = \bigsqcup_{i \ge 0} \mathrm{ICOR}^{(i)}(G)$, and it is a **universal model** of $R$ and $G$ (Definition 13).
 
 "Universal model" is the database phrasing of an initial object: the saturated e-graph maps uniquely into every e-graph that contains $G$ and satisfies $R$. Equality saturation is the **chase** of database theory in disguise: rules become tuple- and equality-generating dependencies, and EqSat terminates iff the corresponding chase does (Theorem 30). Termination is R.E.-complete for one instance, $\Pi_2$-complete for all terms and undecidable for all e-graphs (Theorems 31–33), which is why every practical implementation runs with node, time and iteration budgets.
 

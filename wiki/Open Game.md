@@ -17,7 +17,8 @@ Forgetting $B$, the pair $(P, C)$ is a $\Sigma$-[[Parametric Lens|parametrised l
 - **Functions** $f : X \to Y$, $g : R \to S$ lift to strategically trivial games (Definition 7), and **counits** $(X, X) \to (1, 1)$ close a play–coplay loop by handing a player's own outcome back as utility (Definition 8).
 - **Sequential** (Definition 9) and **parallel** (Definition 10) composition: play composes forwards, coplay backwards as for lenses, strategy sets multiply, and best responses are defined so that *a profile is an equilibrium of the composite iff each part is a best response in the context the other part creates*.
 
-> **Theorem 1** (after quotienting strategy sets by isomorphism). Open games form a symmetric monoidal category $\mathbf{Game}$, and string diagrams in it describe games built from their parts.
+> [!theorem] 1 (after quotienting strategy sets by isomorphism)
+> Open games form a symmetric monoidal category $\mathbf{Game}$, and string diagrams in it describe games built from their parts.
 
 ## Three lens-shaped frameworks, three backward passes
 
