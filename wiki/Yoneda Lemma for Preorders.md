@@ -8,7 +8,8 @@ For a [[Preorder]] $(P, \leq)$ and $p \in P$, the **principal upper set** is $\u
 
 > Source: 7 Sketches Exercise 1.66 ("the Yoneda lemma for preorders"); Kittenlab Lecture 10, 12.
 
-*Proof.* (1) If $q \in \uparrow p$ and $q \leq q'$ then $p \leq q \leq q'$, so $q' \in \uparrow p$. (2) If $p \leq q$ then for $q' \in \uparrow q$ we get $p \leq q \leq q'$, so $\uparrow q \subseteq \uparrow p$; this is monotonicity from $P^{\mathrm{op}}$. (3) Monotonicity gives one direction; conversely $p' \in \uparrow p'$ always, so $\uparrow p' \subseteq \uparrow p$ forces $p' \in \uparrow p$, i.e. $p \leq p'$. $\blacksquare$
+> [!proof]
+> (1) If $q \in \uparrow p$ and $q \leq q'$ then $p \leq q \leq q'$, so $q' \in \uparrow p$. (2) If $p \leq q$ then for $q' \in \uparrow q$ we get $p \leq q \leq q'$, so $\uparrow q \subseteq \uparrow p$; this is monotonicity from $P^{\mathrm{op}}$. (3) Monotonicity gives one direction; conversely $p' \in \uparrow p'$ always, so $\uparrow p' \subseteq \uparrow p$ forces $p' \in \uparrow p$, i.e. $p \leq p'$. $\blacksquare$
 
 "Up to equivalence, to know an element is the same as knowing its upper set — its web of relationships with the other elements." The general [[Yoneda Lemma]] says the same for a [[Category]]: an object is determined by its [[Representable Functor|representable functor]] $\mathrm{Hom}(x, -)$ (Kittenlab: $y_{\mathcal{C}}(i)(j) = 1$ if $i \leq j$ and $\varnothing$ otherwise, so $y(i) \cong y(j)$ iff $i \cong j$). Upper sets $\mathcal{U}(P)$ are the $\mathbb{B}$-valued [[C-Set|copresheaves]], and $\uparrow$ is the [[Yoneda Embedding]].
 

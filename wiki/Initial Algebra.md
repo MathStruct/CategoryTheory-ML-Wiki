@@ -5,7 +5,8 @@ The **initial algebra** of an [[Endofunctor]] $F$ is the [[Initial Object]] $(i,
 > [!lemma] Lambek
 > The structure map $\iota : F i \to i$ is an [[Isomorphism]]; hence $F i \cong i$ — $i$ is a *fixed point* of $F$.
 
-*Proof.* $(F i, F \iota)$ is an algebra, so initiality gives $h : i \to F i$ with $h \circ \iota = F \iota \circ F h$. Then $\iota \circ h$ is an algebra morphism $(i, \iota) \to (i, \iota)$ (paste the square for $h$ with the trivially commuting square for $\iota$), and so is $\mathrm{id}_i$; by uniqueness $\iota \circ h = \mathrm{id}_i$. Then $h \circ \iota = F \iota \circ F h = F(\iota \circ h) = F(\mathrm{id}) = \mathrm{id}_{F i}$. $\blacksquare$
+> [!proof]
+> $(F i, F \iota)$ is an algebra, so initiality gives $h : i \to F i$ with $h \circ \iota = F \iota \circ F h$. Then $\iota \circ h$ is an algebra morphism $(i, \iota) \to (i, \iota)$ (paste the square for $h$ with the trivially commuting square for $\iota$), and so is $\mathrm{id}_i$; by uniqueness $\iota \circ h = \mathrm{id}_i$. Then $h \circ \iota = F \iota \circ F h = F(\iota \circ h) = F(\mathrm{id}) = \mathrm{id}_{F i}$. $\blacksquare$
 
 > Sources: DaoFP §12.2 ("Initial algebra"), §12.3 ("Lambek's Lemma and Fixed Points", "Fixed point in Haskell"), §12.4 ("Catamorphisms", "Examples", "Lists as initial algebras"), §12.5 ("Initial Algebra from Universality"), §12.6 ("Initial Algebra as a Colimit"), Exercise 12.5.1; §7 (natural numbers and lists); §15.3.
 

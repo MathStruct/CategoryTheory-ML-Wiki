@@ -32,7 +32,8 @@ for all $m, n, p \in M$. It is **commutative** if also $m \ast n = n \ast m$.
 > [!proposition]
 > A monoid is precisely the same thing as a [[Category]] with a single object.
 
-*Proof.* If $\mathcal{C}$ has one object $x$ then $\mathrm{Hom}(x,x)$ is a monoid with $\ast = \circ$ and $e = 1_x$. Conversely a monoid $M$ gives a category with one object $x$, $\mathrm{Hom}(x,x) = M$, $\circ = \ast$, $1_x = e$. $\blacksquare$
+> [!proof]
+> If $\mathcal{C}$ has one object $x$ then $\mathrm{Hom}(x,x)$ is a monoid with $\ast = \circ$ and $e = 1_x$. Conversely a monoid $M$ gives a category with one object $x$, $\mathrm{Hom}(x,x) = M$, $\circ = \ast$, $1_x = e$. $\blacksquare$
 
 Preorders and monoids are the two "extremes" of categories: lots of objects and few morphisms, versus one object and many morphisms. A [[Functor]] between monoids-as-categories is a **monoid homomorphism**, a function $F : M \to N$ with $F(a \ast b) = F(a) \ast F(b)$ and $F(e) = e$. A [[Natural Transformation]] between homomorphisms $f, g : G \to H$ of groups is an $h \in H$ with $f(x) = h\, g(x)\, h^{-1}$ — conjugation (Kittenlab Lecture 7).
 

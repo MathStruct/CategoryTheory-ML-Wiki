@@ -21,7 +21,10 @@ In $\mathbf{Cost}$ every $A \subseteq [0, \infty]$ has a join, its infimum in th
 > [!proposition] 2.96
 > A [[Preorder]] has all joins iff it has all meets.
 
-*Proof.* By duality it suffices to show joins give meets. For $A \subseteq P$ let $M_A := \{p \mid p \leq a \text{ for all } a \in A\}$ and $m_A := \bigvee M_A$. Then $m_A \leq a$ for all $a \in A$ (each $p \in M_A$ is $\leq a$, so is their join), and any lower bound $m'$ of $A$ lies in $M_A$, hence $m' \leq m_A$. $\blacksquare$ So a quantale has all meets too.
+> [!proof]
+> By duality it suffices to show joins give meets. For $A \subseteq P$ let $M_A := \{p \mid p \leq a \text{ for all } a \in A\}$ and $m_A := \bigvee M_A$. Then $m_A \leq a$ for all $a \in A$ (each $p \in M_A$ is $\leq a$, so is their join), and any lower bound $m'$ of $A$ lies in $M_A$, hence $m' \leq m_A$. $\blacksquare$
+
+So a quantale has all meets too.
 
 > [!proposition] 2.98
 > A symmetric monoidal preorder with all joins is closed (hence a quantale) iff $\otimes$ distributes over joins, $v \otimes \bigvee A \cong \bigvee_{a \in A} v \otimes a$; then $v \multimap w = \bigvee \{a \mid a \otimes v \leq w\}$ ([[Adjoint Functor Theorem for Preorders]]).

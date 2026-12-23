@@ -34,7 +34,12 @@ A monoid is **cyclic** if it has a presentation with a single generator $Q$. Exa
 - $\mathbb N$ (infinite), or
 - $C_{n,k} := \langle Q \mid Q^{n+k} = Q^n \rangle$ for some **tail** $n \geq 0$ and **cycle length** $k \geq 1$, with the $n + k$ elements $Q^0, \dots, Q^{n+k-1}$ — "rho-shaped": a tail of length $n$ running into a cycle of length $k$.
 
-(CTfS's hint — "classified by $\mathbb N \sqcup \{\infty\}$" — is on the right track but one number is not enough: the tail and the cycle can vary independently.) *Proof sketch.* If the powers $Q^i$ are all distinct the monoid is $\mathbb N$. Otherwise let $n$ be the least exponent such that $Q^n = Q^{n+k}$ for some $k \geq 1$, and $k$ the least such; then $Q^i = Q^j$ iff $i = j$ or $i, j \geq n$ and $i \equiv j \pmod k$. $\blacksquare$ The cyclic *groups* are those with $n = 0$: $\mathbb Z/k$ (and $\mathbb Z$, which as a monoid needs two generators) ([[CTfS Chapter 3 Exercises#Exercise 3.2.1.8|CTfS Exercise 3.2.1.8]]). The same monoids appear as the one-object [[Database Schema|schema]] $\mathrm{Loop}$ with the PED $f^{n+k} = f^n$ (a finite hierarchy with $n$ management levels is $C_{n,1}$), and 7 Sketches Exercise 3.19's $s^4 = s^2$ is $C_{2,2}$.
+(CTfS's hint — "classified by $\mathbb N \sqcup \{\infty\}$" — is on the right track but one number is not enough: the tail and the cycle can vary independently.)
+
+> [!proof] sketch
+> If the powers $Q^i$ are all distinct the monoid is $\mathbb N$. Otherwise let $n$ be the least exponent such that $Q^n = Q^{n+k}$ for some $k \geq 1$, and $k$ the least such; then $Q^i = Q^j$ iff $i = j$ or $i, j \geq n$ and $i \equiv j \pmod k$. $\blacksquare$
+
+The cyclic *groups* are those with $n = 0$: $\mathbb Z/k$ (and $\mathbb Z$, which as a monoid needs two generators) ([[CTfS Chapter 3 Exercises#Exercise 3.2.1.8|CTfS Exercise 3.2.1.8]]). The same monoids appear as the one-object [[Database Schema|schema]] $\mathrm{Loop}$ with the PED $f^{n+k} = f^n$ (a finite hierarchy with $n$ management levels is $C_{n,1}$), and 7 Sketches Exercise 3.19's $s^4 = s^2$ is $C_{2,2}$.
 
 ## Universal property
 

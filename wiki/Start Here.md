@@ -10,6 +10,7 @@ Welcome. This vault is a wiki built from four sources — Fong & Spivak's *An In
 - Links to notes that do not exist are intentional loose ends; the graph view will show them.
 - Formulas are LaTeX (`$…$` inline, `$$…$$` display); commutative diagrams are `tikz` blocks (tikz-cd).
 - Theorems are callouts, `> [!theorem] 6.58 (name)` (or `lemma`, `proposition`, `corollary`, `definition`, `remark`), with the source's number as written there; an id such as `^thm-6-58` after one lets other notes link to it, e.g. [[Frobenius Monoid#^thm-6-58|Theorem 6.58]].
+- Proofs are callouts too, `> [!proof]`, or with a title that follows the word: `> [!proof] of (1)`. The website shows them open, and they can be folded.
 
 ## How to read a note
 

@@ -13,7 +13,10 @@ Let $\mathcal{C}$ have [[Pushout|pushouts]]. **$\mathrm{Csp}(\mathcal{C})$** has
 > [!proposition] well-definedness
 > Given equivalent cospans $X \to A \leftarrow Y \sim X \to A' \leftarrow Y$ (via $\phi$) and $Y \to B \leftarrow Z \sim Y \to B' \leftarrow Z$ (via $\psi$), there is an isomorphism $\phi +_Y \psi : A +_Y B \to A' +_Y B'$ compatible with all legs.
 
-*Proof.* The two pushout spans are functors $F, F' : \mathsf{D} \to \mathcal{C}$ from $\bullet \leftarrow \bullet \to \bullet$; the given isomorphisms $\phi, \psi$ and $1_Y$ assemble into a [[Natural Isomorphism]] $F \cong F'$ (naturality is exactly the commuting of the legs). Then $\mathrm{Hom}(F, \Delta -) \cong \mathrm{Hom}(F', \Delta -)$, and representing objects of isomorphic functors are isomorphic ("that's Yoneda, baby!"). Tracing the construction shows the legs commute. $\blacksquare$ "Our first big serious proof in category theory: when in doubt, go back to definitions."
+> [!proof]
+> The two pushout spans are functors $F, F' : \mathsf{D} \to \mathcal{C}$ from $\bullet \leftarrow \bullet \to \bullet$; the given isomorphisms $\phi, \psi$ and $1_Y$ assemble into a [[Natural Isomorphism]] $F \cong F'$ (naturality is exactly the commuting of the legs). Then $\mathrm{Hom}(F, \Delta -) \cong \mathrm{Hom}(F', \Delta -)$, and representing objects of isomorphic functors are isomorphic ("that's Yoneda, baby!"). Tracing the construction shows the legs commute. $\blacksquare$
+
+"Our first big serious proof in category theory: when in doubt, go back to definitions."
 
 ## Uses
 

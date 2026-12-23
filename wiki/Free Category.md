@@ -4,7 +4,8 @@ For any [[Graph]] $G = (V, A, s, t)$, the **free category** $\mathrm{Free}(G)$ (
 
 > Sources: 7 Sketches Definition 3.7, Eq. (3.8), Example 3.13, Exercises 3.9, 3.10, 3.12, 3.15, 3.33; Remark 3.23; Kittenlab Lecture 6; DaoFP §8.1 (stick-figure categories), §10.9 (free constructions); CTfS §3.3.2 (Definition 3.3.2.1, Example 3.3.2.2, Exercises 3.3.2.3–3.3.2.4), Examples 4.1.2.19, 4.1.2.27, Exercises 4.1.2.28–4.1.2.31
 
-*Proof that it is a category* ([[7S Chapter 3 Exercises#Exercise 3.9|7S Exercise 3.9]]): define a path as $(v, a_1, \dots, a_n)$ with $s(a_1) = v$ and $t(a_i) = s(a_{i+1})$; concatenation $(v, a_1..a_m) \mathbin{;} (w, b_1..b_n) = (v, a_1, .., a_m, b_1, .., b_n)$ when $t(p) = w$. Concatenating with a length-0 path returns the same tuple (unitality), and either bracketing of three paths yields the same tuple (associativity). $\blacksquare$
+> [!proof] that it is a category ([[7S Chapter 3 Exercises#Exercise 3.9|7S Exercise 3.9]])
+> Define a path as $(v, a_1, \dots, a_n)$ with $s(a_1) = v$ and $t(a_i) = s(a_{i+1})$; concatenation $(v, a_1..a_m) \mathbin{;} (w, b_1..b_n) = (v, a_1, .., a_m, b_1, .., b_n)$ when $t(p) = w$. Concatenating with a length-0 path returns the same tuple (unitality), and either bracketing of three paths yields the same tuple (associativity). $\blacksquare$
 
 ## Examples
 

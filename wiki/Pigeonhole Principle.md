@@ -5,7 +5,8 @@
 
 > Source: Kittenlab Lecture 2.
 
-*Proof.* Suppose no such pair exists. Writing $X = \{x_1, \dots, x_n\}$ with the $x_i$ distinct, the values $f(x_1), \dots, f(x_n)$ are all distinct, so $Y$ has at least $n$ distinct elements — contradicting that $Y$ is smaller. $\blacksquare$
+> [!proof]
+> Suppose no such pair exists. Writing $X = \{x_1, \dots, x_n\}$ with the $x_i$ distinct, the values $f(x_1), \dots, f(x_n)$ are all distinct, so $Y$ has at least $n$ distinct elements — contradicting that $Y$ is smaller. $\blacksquare$
 
 **Example.** Any five points on the unit sphere have four lying in a common closed hemisphere: pick two, they determine a great circle; at least two of the remaining three lie on one of the hemispheres it bounds.
 

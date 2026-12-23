@@ -9,7 +9,8 @@ A set $A$ has **cardinality** $n \in \mathbb{N}$, written $|A| = n$, if there is
 > [!theorem]
 > If two finite sets have the same cardinality, then they are [[Isomorphism|isomorphic]].
 
-*Proof (induction on cardinality).* If $A$ and $B$ both have $0$ elements they are the same set and the identity is an isomorphism. Suppose all sets of cardinality $n$ are isomorphic and let $A = \{a\} \cup A'$, $B = \{b\} \cup B'$ have cardinality $n+1$. By hypothesis there is an isomorphism $f' : A' \to B'$; define $f(a) = b$ and $f(x) = f'(x)$ for $x \in A'$. This is surjective (hits $b$ and, by hypothesis, everything in $B'$) and injective (distinct elements of $A'$ go to distinct elements; $f(a) = b \notin B'$). By [[Bijection|the theorem on bijections]] $f$ is an isomorphism. $\blacksquare$
+> [!proof] (induction on cardinality)
+> If $A$ and $B$ both have $0$ elements they are the same set and the identity is an isomorphism. Suppose all sets of cardinality $n$ are isomorphic and let $A = \{a\} \cup A'$, $B = \{b\} \cup B'$ have cardinality $n+1$. By hypothesis there is an isomorphism $f' : A' \to B'$; define $f(a) = b$ and $f(x) = f'(x)$ for $x \in A'$. This is surjective (hits $b$ and, by hypothesis, everything in $B'$) and injective (distinct elements of $A'$ go to distinct elements; $f(a) = b \notin B'$). By [[Bijection|the theorem on bijections]] $f$ is an isomorphism. $\blacksquare$
 
 Conversely an isomorphism preserves cardinality, so *cardinality is a complete invariant of finite sets up to isomorphism*: the [[Skeleton|skeleton]] of $\mathbf{FinSet}$ is the category of ordinals $\underline{n}$. The [[Pigeonhole Principle]] is the contrapositive for injections. 7 Sketches uses cardinality $|\cdot| : \mathcal{P}(X) \to \mathbb{N}$ as an example of a [[Monotone Map]] (Example 1.62).
 
