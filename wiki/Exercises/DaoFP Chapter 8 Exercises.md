@@ -2,6 +2,11 @@
 aliases:
   - "Solutions/DaoFP Chapter 8 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 5 Exercises]]", type: requires }
+  - { to: "[[Functor]]", type: requires }
+  - { to: "[[Bifunctor]]", type: requires }
+  - { to: "[[Contravariant Functor]]", type: requires }
 ---
 
 #exercise #solution

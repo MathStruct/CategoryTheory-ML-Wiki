@@ -2,6 +2,12 @@
 aliases:
   - "Solutions/DaoFP Chapter 14 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 12 Exercises]]", type: requires }
+  - { to: "[[Monad]]", type: requires }
+  - { to: "[[Do Notation]]", type: requires }
+  - { to: "[[Free Monad]]", type: requires }
+  - { to: "[[Applicative Functor]]", type: requires }
 ---
 
 #exercise #solution

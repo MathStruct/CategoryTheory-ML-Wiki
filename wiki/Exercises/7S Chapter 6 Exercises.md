@@ -2,6 +2,15 @@
 aliases:
   - "Solutions/7S Chapter 6 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 5 Exercises]]", type: requires }
+  - { to: "[[Initial Object]]", type: requires }
+  - { to: "[[Coproduct]]", type: requires }
+  - { to: "[[Pushout]]", type: requires }
+  - { to: "[[Finite Colimits in Set]]", type: requires }
+  - { to: "[[Frobenius Monoid]]", type: requires }
+  - { to: "[[Hypergraph Category]]", type: requires }
+  - { to: "[[Decorated Cospan]]", type: requires }
 ---
 
 #exercise #solution

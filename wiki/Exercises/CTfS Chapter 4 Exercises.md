@@ -2,6 +2,17 @@
 aliases:
   - "Solutions/CTfS Chapter 4 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[CTfS Chapter 3 Exercises]]", type: requires }
+  - { to: "[[Category]]", type: requires }
+  - { to: "[[Functor]]", type: requires }
+  - { to: "[[Natural Transformation]]", type: requires }
+  - { to: "[[Categories and Schemas are Equivalent]]", type: requires }
+  - { to: "[[Full and Faithful Functor]]", type: requires }
+  - { to: "[[Equivalence of Categories]]", type: requires }
+  - { to: "[[Yoneda Lemma]]", type: requires }
+  - { to: "[[Limit]]", type: requires }
+  - { to: "[[Cone Category]]", type: requires }
 ---
 
 #exercise #solution

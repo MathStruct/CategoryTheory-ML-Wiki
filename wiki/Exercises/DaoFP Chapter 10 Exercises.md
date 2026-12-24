@@ -2,6 +2,12 @@
 aliases:
   - "Solutions/DaoFP Chapter 10 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 6 Exercises]]", type: requires }
+  - { to: "[[DaoFP Chapter 9 Exercises]]", type: requires }
+  - { to: "[[Adjunction]]", type: requires }
+  - { to: "[[Unit and Counit of an Adjunction]]", type: requires }
+  - { to: "[[Free-Forgetful Adjunction]]", type: requires }
 ---
 
 #exercise #solution

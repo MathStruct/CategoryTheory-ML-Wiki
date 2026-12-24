@@ -2,6 +2,18 @@
 aliases:
   - "Solutions/7S Chapter 7 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 2 Exercises]]", type: requires }
+  - { to: "[[7S Chapter 3 Exercises]]", type: requires }
+  - { to: "[[Pullback]]", type: requires }
+  - { to: "[[Topological Space]]", type: requires }
+  - { to: "[[Presheaf]]", type: requires }
+  - { to: "[[Sheaf]]", type: requires }
+  - { to: "[[Sheaf of Sections]]", type: requires }
+  - { to: "[[Subobject Classifier]]", type: requires }
+  - { to: "[[Internal Logic of a Topos]]", type: requires }
+  - { to: "[[Quantification]]", type: requires }
+  - { to: "[[Modality]]", type: requires }
 ---
 
 #exercise #solution

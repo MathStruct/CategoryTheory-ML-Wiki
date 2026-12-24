@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 6 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 5 Exercises]]", type: requires }
+  - { to: "[[Exponential Object]]", type: requires }
+  - { to: "[[Bicartesian Closed Category]]", type: requires }
 ---
 
 #exercise #solution

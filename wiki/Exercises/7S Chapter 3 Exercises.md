@@ -2,6 +2,17 @@
 aliases:
   - "Solutions/7S Chapter 3 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 1 Exercises]]", type: requires }
+  - { to: "[[Category]]", type: requires }
+  - { to: "[[Free Category]]", type: requires }
+  - { to: "[[Functor]]", type: requires }
+  - { to: "[[Natural Transformation]]", type: requires }
+  - { to: "[[C-Set]]", type: requires }
+  - { to: "[[Data Migration Functor]]", type: requires }
+  - { to: "[[Terminal Object]]", type: requires }
+  - { to: "[[Product]]", type: requires }
+  - { to: "[[Limit]]", type: requires }
 ---
 
 #exercise #solution

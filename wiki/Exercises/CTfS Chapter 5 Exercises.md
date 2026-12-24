@@ -2,6 +2,15 @@
 aliases:
   - "Solutions/CTfS Chapter 5 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[CTfS Chapter 4 Exercises]]", type: requires }
+  - { to: "[[Adjunction]]", type: requires }
+  - { to: "[[Data Migration Functor]]", type: requires }
+  - { to: "[[Sheaf]]", type: requires }
+  - { to: "[[Monad]]", type: requires }
+  - { to: "[[Power Set Monad]]", type: requires }
+  - { to: "[[Kleisli Category]]", type: requires }
+  - { to: "[[Operad]]", type: requires }
 ---
 
 #exercise #solution

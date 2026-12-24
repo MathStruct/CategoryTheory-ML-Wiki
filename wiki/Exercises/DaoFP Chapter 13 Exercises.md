@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 13 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 12 Exercises]]", type: requires }
+  - { to: "[[Terminal Coalgebra]]", type: requires }
+  - { to: "[[Initial Algebra]]", type: requires }
 ---
 
 #exercise #solution

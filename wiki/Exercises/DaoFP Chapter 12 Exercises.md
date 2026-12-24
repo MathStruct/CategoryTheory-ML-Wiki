@@ -2,6 +2,11 @@
 aliases:
   - "Solutions/DaoFP Chapter 12 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 7 Exercises]]", type: requires }
+  - { to: "[[DaoFP Chapter 8 Exercises]]", type: requires }
+  - { to: "[[Algebra of an Endofunctor]]", type: requires }
+  - { to: "[[Initial Algebra]]", type: requires }
 ---
 
 #exercise #solution

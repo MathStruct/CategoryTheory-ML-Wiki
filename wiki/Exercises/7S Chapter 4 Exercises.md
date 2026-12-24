@@ -2,6 +2,16 @@
 aliases:
   - "Solutions/7S Chapter 4 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 2 Exercises]]", type: requires }
+  - { to: "[[7S Chapter 3 Exercises]]", type: requires }
+  - { to: "[[Profunctor]]", type: requires }
+  - { to: "[[Feasibility Relation]]", type: requires }
+  - { to: "[[Category of Profunctors]]", type: requires }
+  - { to: "[[Companion and Conjoint]]", type: requires }
+  - { to: "[[Collage]]", type: requires }
+  - { to: "[[Monoidal Category]]", type: requires }
+  - { to: "[[Compact Closed Category]]", type: requires }
 ---
 
 #exercise #solution

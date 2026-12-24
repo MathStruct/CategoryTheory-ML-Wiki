@@ -2,6 +2,14 @@
 aliases:
   - "Solutions/DaoFP Chapter 19 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 10 Exercises]]", type: requires }
+  - { to: "[[DaoFP Chapter 16 Exercises]]", type: requires }
+  - { to: "[[DaoFP Chapter 17 Exercises]]", type: requires }
+  - { to: "[[Kan Extension]]", type: requires }
+  - { to: "[[Codensity Monad]]", type: requires }
+  - { to: "[[Day Convolution]]", type: requires }
+  - { to: "[[Monoidal Closed Category]]", type: requires }
 ---
 
 #exercise #solution

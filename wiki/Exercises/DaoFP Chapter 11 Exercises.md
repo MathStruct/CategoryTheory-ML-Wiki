@@ -2,6 +2,13 @@
 aliases:
   - "Solutions/DaoFP Chapter 11 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 10 Exercises]]", type: requires }
+  - { to: "[[Dependent Type]]", type: requires }
+  - { to: "[[Pullback]]", type: requires }
+  - { to: "[[Slice Category]]", type: requires }
+  - { to: "[[Base Change Functor]]", type: requires }
+  - { to: "[[Dependent Product]]", type: requires }
 ---
 
 #exercise #solution

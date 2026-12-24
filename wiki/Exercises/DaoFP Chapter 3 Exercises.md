@@ -2,6 +2,11 @@
 aliases:
   - "Solutions/DaoFP Chapter 3 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 2 Exercises]]", type: requires }
+  - { to: "[[Isomorphism]]", type: requires }
+  - { to: "[[Terminal Object]]", type: requires }
+  - { to: "[[Natural Transformation]]", type: requires }
 ---
 
 #exercise #solution

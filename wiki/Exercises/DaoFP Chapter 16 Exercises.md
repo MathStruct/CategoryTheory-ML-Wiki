@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 16 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 14 Exercises]]", type: requires }
+  - { to: "[[Comonad]]", type: requires }
+  - { to: "[[Store Comonad]]", type: requires }
 ---
 
 #exercise #solution

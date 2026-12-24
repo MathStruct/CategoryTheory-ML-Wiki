@@ -2,6 +2,11 @@
 aliases:
   - "Solutions/DaoFP Chapter 15 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 10 Exercises]]", type: requires }
+  - { to: "[[DaoFP Chapter 14 Exercises]]", type: requires }
+  - { to: "[[String Diagram]]", type: requires }
+  - { to: "[[Monads from Adjunctions]]", type: requires }
 ---
 
 #exercise #solution
