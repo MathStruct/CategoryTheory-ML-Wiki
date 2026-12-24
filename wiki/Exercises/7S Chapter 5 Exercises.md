@@ -2,6 +2,14 @@
 aliases:
   - "Solutions/7S Chapter 5 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 4 Exercises]]", type: requires }
+  - { to: "[[Prop]]", type: requires }
+  - { to: "[[Free Prop]]", type: requires }
+  - { to: "[[Port Graph]]", type: requires }
+  - { to: "[[Prop of Matrices]]", type: requires }
+  - { to: "[[Signal Flow Graph]]", type: requires }
+  - { to: "[[Graphical Linear Algebra]]", type: requires }
 ---
 
 #exercise #solution

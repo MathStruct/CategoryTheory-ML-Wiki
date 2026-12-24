@@ -2,6 +2,14 @@
 aliases:
   - "Solutions/DaoFP Chapter 17 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 9 Exercises]]", type: requires }
+  - { to: "[[Profunctor]]", type: requires }
+  - { to: "[[Collage]]", type: requires }
+  - { to: "[[End]]", type: requires }
+  - { to: "[[Coend]]", type: requires }
+  - { to: "[[Ninja Yoneda Lemma]]", type: requires }
+  - { to: "[[Day Convolution]]", type: requires }
 ---
 
 #exercise #solution

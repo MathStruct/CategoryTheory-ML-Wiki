@@ -2,6 +2,11 @@
 aliases:
   - "Solutions/DaoFP Chapter 18 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 17 Exercises]]", type: requires }
+  - { to: "[[Tannakian Reconstruction]]", type: requires }
+  - { to: "[[Tambara Module]]", type: requires }
+  - { to: "[[Profunctor Optics]]", type: requires }
 ---
 
 #exercise #solution

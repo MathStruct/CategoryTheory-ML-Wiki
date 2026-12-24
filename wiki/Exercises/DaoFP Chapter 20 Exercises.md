@@ -2,6 +2,12 @@
 aliases:
   - "Solutions/DaoFP Chapter 20 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 19 Exercises]]", type: requires }
+  - { to: "[[Enriched Category]]", type: requires }
+  - { to: "[[Opposite Enriched Category]]", type: requires }
+  - { to: "[[Enriched Functor]]", type: requires }
+  - { to: "[[Weighted Limit]]", type: requires }
 ---
 
 #exercise #solution

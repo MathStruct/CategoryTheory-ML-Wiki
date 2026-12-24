@@ -2,6 +2,13 @@
 aliases:
   - "Solutions/DaoFP Chapter 2 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[Category]]", type: requires }
+  - { to: "[[Function Composition]]", type: requires }
+  - { to: "[[Hom Functor]]", type: requires }
+  - { to: "[[Terminal Object]]", type: requires }
+  - { to: "[[Monomorphism]]", type: requires }
+  - { to: "[[Epimorphism]]", type: requires }
 ---
 
 #exercise #solution

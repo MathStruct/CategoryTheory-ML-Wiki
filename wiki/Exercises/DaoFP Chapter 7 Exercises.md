@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 7 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 6 Exercises]]", type: requires }
+  - { to: "[[Natural Numbers Object]]", type: requires }
+  - { to: "[[List]]", type: requires }
 ---
 
 #exercise #solution

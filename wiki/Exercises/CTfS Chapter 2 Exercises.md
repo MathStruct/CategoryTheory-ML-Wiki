@@ -2,6 +2,16 @@
 aliases:
   - "Solutions/CTfS Chapter 2 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[Olog]]", type: requires }
+  - { to: "[[Function]]", type: requires }
+  - { to: "[[Pullback]]", type: requires }
+  - { to: "[[Finite Limits in Set]]", type: requires }
+  - { to: "[[Equivalence Relation]]", type: requires }
+  - { to: "[[Pushout]]", type: requires }
+  - { to: "[[Finite Colimits in Set]]", type: requires }
+  - { to: "[[Arithmetic of Sets]]", type: requires }
+  - { to: "[[Multiset]]", type: requires }
 ---
 
 #exercise #solution

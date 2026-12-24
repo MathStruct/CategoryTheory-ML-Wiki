@@ -2,6 +2,13 @@
 aliases:
   - "Solutions/DaoFP Chapter 9 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 8 Exercises]]", type: requires }
+  - { to: "[[Natural Transformation]]", type: requires }
+  - { to: "[[Limit]]", type: requires }
+  - { to: "[[Colimit]]", type: requires }
+  - { to: "[[Yoneda Lemma]]", type: requires }
+  - { to: "[[Representable Functor]]", type: requires }
 ---
 
 #exercise #solution

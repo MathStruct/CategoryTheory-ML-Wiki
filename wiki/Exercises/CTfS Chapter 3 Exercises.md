@@ -2,6 +2,16 @@
 aliases:
   - "Solutions/CTfS Chapter 3 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[CTfS Chapter 2 Exercises]]", type: requires }
+  - { to: "[[Monoid]]", type: requires }
+  - { to: "[[Free Monoid]]", type: requires }
+  - { to: "[[Monoid Action]]", type: requires }
+  - { to: "[[Group Action]]", type: requires }
+  - { to: "[[Graph Homomorphism]]", type: requires }
+  - { to: "[[Preorder]]", type: requires }
+  - { to: "[[Meet]]", type: requires }
+  - { to: "[[Database Schema]]", type: requires }
 ---
 
 #exercise #solution

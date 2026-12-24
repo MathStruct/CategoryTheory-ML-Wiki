@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 5 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 4 Exercises]]", type: requires }
+  - { to: "[[Cartesian Category]]", type: requires }
+  - { to: "[[Sum Type]]", type: requires }
 ---
 
 #exercise #solution

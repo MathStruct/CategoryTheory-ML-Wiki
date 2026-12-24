@@ -2,6 +2,14 @@
 aliases:
   - "Solutions/7S Chapter 2 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[7S Chapter 1 Exercises]]", type: requires }
+  - { to: "[[Symmetric Monoidal Preorder]]", type: requires }
+  - { to: "[[Quantale]]", type: requires }
+  - { to: "[[Enriched Category]]", type: requires }
+  - { to: "[[Lawvere Metric Space]]", type: requires }
+  - { to: "[[Monoidal Monotone Map]]", type: requires }
+  - { to: "[[Matrix Multiplication in a Quantale]]", type: requires }
 ---
 
 #exercise #solution

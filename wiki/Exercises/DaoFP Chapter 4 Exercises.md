@@ -2,6 +2,10 @@
 aliases:
   - "Solutions/DaoFP Chapter 4 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[DaoFP Chapter 3 Exercises]]", type: requires }
+  - { to: "[[Sum Type]]", type: requires }
+  - { to: "[[Initial Object]]", type: requires }
 ---
 
 #exercise #solution

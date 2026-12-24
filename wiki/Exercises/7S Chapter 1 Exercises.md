@@ -2,6 +2,13 @@
 aliases:
   - "Solutions/7S Chapter 1 Solutions"
 items: [exercise]
+edges:
+  - { to: "[[Preorder]]", type: requires }
+  - { to: "[[Monotone Map]]", type: requires }
+  - { to: "[[Partition]]", type: requires }
+  - { to: "[[Meet]]", type: requires }
+  - { to: "[[Join]]", type: requires }
+  - { to: "[[Galois Connection]]", type: requires }
 ---
 
 #exercise #solution
