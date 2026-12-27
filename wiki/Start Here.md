@@ -40,7 +40,7 @@ CTfS's angle ("categories without admitting it", then basic category theory): [[
 
 ### Stage 3 — Limits, colimits, adjunctions (7 Sketches Ch. 3 & 6, DaoFP Ch. 9–10, Kittenlab 8–13)
 [[Cone]], [[Cone Category]], [[Limit]], [[Pullback]], [[Equalizer]], [[Finite Limits in Set]] → [[Cocone]], [[Colimit]], [[Pushout]], [[Coequalizer]], [[Finite Colimits in Set]], [[Colimits and Connection]] → [[Adjunction]], [[Unit and Counit of an Adjunction]], [[Free-Forgetful Adjunction]], [[Right Adjoints Preserve Limits]], [[Adjoint Functor Theorem]] → [[Data Migration Functor]] → [[Exponential Object]], [[Currying]], [[Cartesian Closed Category]].
-*Exercises*: [[7S Chapter 3 Exercises#Exercise 3.79|7S 3.79]]–3.101 and [[7S Chapter 6 Exercises#Exercise 6.3|6.3]]–6.41; [[DaoFP Chapter 9 Exercises]], [[DaoFP Chapter 10 Exercises]]; CTfS §4.5 and §5.1 in [[CTfS Chapter 4 Exercises]], [[CTfS Chapter 5 Exercises]].
+*Exercises*: [[7S Chapter 3 Exercises#Exercise 3.81|7S 3.81]]–3.101 and [[7S Chapter 6 Exercises#Exercise 6.3|6.3]]–6.41; [[DaoFP Chapter 9 Exercises]], [[DaoFP Chapter 10 Exercises]]; CTfS §4.5 and §5.1 in [[CTfS Chapter 4 Exercises]], [[CTfS Chapter 5 Exercises]].
 
 ### Stage 4 — Monoidal structure (7 Sketches Ch. 2 & 4)
 [[Symmetric Monoidal Preorder]], [[Wiring Diagram]], [[Resource Theory]] → [[Enriched Category]], [[Lawvere Metric Space]], [[Quantale]], [[Matrix Multiplication in a Quantale]] → [[Monoidal Category]], [[Symmetric Monoidal Category]], [[Monoid Object]], [[Monoidal Functor]] → [[Profunctor]], [[Feasibility Relation]], [[Compact Closed Category]].
